@@ -1,2 +1,8 @@
 node_modules
 dist
+public/data/articles.json
+public/data/external-knowledge.json
+public/data/source-registry.json
+.env
+.env.*
+!.env.example

@@ -1,102 +1,40 @@
-/* Global Styles */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&display=swap");
+
+:root { --bg:#07110b; --surface:#0d1c12; --surface-2:#12251a; --text:#edf1ed; --muted:#899d90; --border:#2d4836; --accent:#39ff78; --sans:"Inter",system-ui,sans-serif; --mono:"JetBrains Mono",monospace; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; background:var(--bg); }
+body { margin:0; min-width:320px; color:var(--text); background:var(--bg); font-family:var(--sans); -webkit-font-smoothing:antialiased; }
+button,input,textarea,select { font:inherit; }
+button,a { -webkit-tap-highlight-color:transparent; }
+a { color:inherit; }
+button:focus-visible,a:focus-visible,input:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+::selection { color:#061009; background:#39ff78; }
+::-webkit-scrollbar { width:9px; height:9px; }
+::-webkit-scrollbar-track { background:#07100a; }
+::-webkit-scrollbar-thumb { background:#2d5238; border:2px solid #07100a; border-radius:10px; }
+.app { min-height:100vh; overflow:hidden; }
+.site-main { min-height:calc(100vh - 56px); padding-top:56px; animation:page-in 230ms ease both; }
+@keyframes page-in { from{opacity:0;transform:translateY(3px)} to{opacity:1;transform:none} }
+.skip-link { position:fixed; top:-60px; left:18px; z-index:2100; padding:10px 14px; color:#051008; background:var(--accent); font:600 11px var(--mono); }
+.skip-link:focus { top:10px; }
+.content-shell { width:min(1180px,calc(100% - 64px)); margin-inline:auto; }
+.page-section { min-height:calc(100vh - 56px); }
+.app-button { min-height:38px; display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:8px 14px; border:1px solid #345941; border-radius:5px; color:#c6d8cb; background:rgba(10,25,15,.7); font:500 10px var(--sans); text-decoration:none; cursor:pointer; transition:border-color 150ms ease,background 150ms ease,transform 150ms ease; }
+.app-button:hover { transform:translateY(-1px); border-color:#3fa25c; background:#16321f; }
+.app-button.primary { color:#05210d; border-color:#39f878; background:#39ef72; font-weight:600; }
+.app-button.primary:hover { background:#56ff88; }
+.tag-list { display:flex; flex-wrap:wrap; gap:6px; }
+.tag-list span { padding:4px 7px; border:1px solid #294933; border-radius:3px; color:#8faf99; background:#102318; font:400 8px var(--mono); }
+.window-controls { display:flex; gap:6px; }
+.window-controls i { width:8px; height:8px; border-radius:50%; background:#e25953; }
+.window-controls i:nth-child(2) { background:#d9ae49; }
+.window-controls i:last-child { background:#49b767; }
+.status-dot { width:6px; height:6px; display:inline-block; border-radius:50%; background:var(--accent); box-shadow:0 0 7px rgba(57,255,120,.35); }
+@media (max-width:720px) {
+  .content-shell { width:calc(100% - 28px); }
+  .reference-heading h1 { font-size:30px; }
 }
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  background: linear-gradient(135deg, #0d1117 0%, #161b22 100%);
-  color: #e8e8e8;
-  -webkit-tap-highlight-color: transparent;
-}
-
-.app {
-  width: 100%;
-  min-height: 100vh;
-  overflow-x: hidden;
-}
-
-/* Common Animations */
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-
-@keyframes slideInUp {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-/* Scrollbar Styling */
-::-webkit-scrollbar {
-  width: 10px;
-}
-
-::-webkit-scrollbar-track {
-  background: #0f1419;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #e56f51;
-  border-radius: 5px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #c9573d;
-}
-
-/* Selection Styling */
-::selection {
-  background: #f2b66d;
-  color: white;
-}
-
-/* Mobile Optimizations */
-@media (max-width: 768px) {
-  html {
-    font-size: 14px;
-  }
-
-  body {
-    overflow-x: hidden;
-  }
-
-  .container {
-    padding: 0 15px;
-  }
-}
-
-@media (max-width: 480px) {
-  html {
-    font-size: 13px;
-  }
-
-  body {
-    padding: 0;
-  }
-
-  input,
-  textarea,
-  select,
-  button {
-    font-size: 16px;
-  }
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  *,*::before,*::after { animation-duration:1ms!important; animation-iteration-count:1!important; transition-duration:1ms!important; }
 }

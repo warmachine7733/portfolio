@@ -1,6 +1,9 @@
 const HtmlWebpackPlugin = require("html-webpack-plugin");
 const CopyPlugin = require("copy-webpack-plugin");
 const path = require("path");
+const webpack = require("webpack");
+
+require("dotenv").config({ path: path.resolve(".env.local") });
 
 const SRC_DIR = path.resolve("src");
 
@@ -30,6 +33,10 @@ module.exports = {
     ],
   },
   plugins: [
+    new webpack.DefinePlugin({
+      "process.env.OPENROUTER_API_KEY": JSON.stringify(process.env.OPENROUTER_API_KEY || ""),
+      "process.env.OPENROUTER_MODEL": JSON.stringify(process.env.OPENROUTER_MODEL || "openrouter/free"),
+    }),
     new CopyPlugin({
       patterns: [{ from: "public", to: ".", globOptions: { ignore: ["**/index.html"] } }],
     }),

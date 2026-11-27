@@ -1,13 +1,27 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { Worker, Viewer } from "@react-pdf-viewer/core";
 import { defaultLayoutPlugin } from "@react-pdf-viewer/default-layout";
 import "@react-pdf-viewer/core/lib/styles/index.css";
 import "@react-pdf-viewer/default-layout/lib/styles/index.css";
 import "./Resume.css";
 
-export const Resume: React.FC = () => {
-  const [isViewerOpen, setIsViewerOpen] = useState(false);
+interface ResumeProps {
+  initiallyOpen?: boolean;
+  onClose?: () => void;
+}
+
+export const Resume: React.FC<ResumeProps> = ({ initiallyOpen = false, onClose }) => {
+  const [isViewerOpen, setIsViewerOpen] = useState(initiallyOpen);
   const layoutPlugin = defaultLayoutPlugin();
+
+  useEffect(() => {
+    if (initiallyOpen) setIsViewerOpen(true);
+  }, [initiallyOpen]);
+
+  const closeViewer = () => {
+    setIsViewerOpen(false);
+    onClose?.();
+  };
 
   return (
     <section id="resume" className="resume">
@@ -43,14 +57,14 @@ export const Resume: React.FC = () => {
           role="dialog"
           aria-modal="true"
           aria-label="Resume preview"
-          onClick={() => setIsViewerOpen(false)}
+          onClick={closeViewer}
         >
           <div className="resume-modal-content" onClick={(event) => event.stopPropagation()}>
             <button
               type="button"
               className="resume-modal-close"
               aria-label="Close resume preview"
-              onClick={() => setIsViewerOpen(false)}
+              onClick={closeViewer}
             >
               Close
             </button>

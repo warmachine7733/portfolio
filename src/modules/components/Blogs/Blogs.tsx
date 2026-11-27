@@ -1,8 +1,9 @@
-import React, { useState, useEffect } from "react";
+import React, { useEffect, useState } from "react";
 import { Blog } from "../../../data/blog.types";
 import "./Blogs.css";
 
 const BLOG_API_URL = "https://prateek-io-server.vercel.app/getBlogsFromDb";
+const formatDate = (date: string) => new Date(date).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
 
 export const Blogs: React.FC = () => {
   const [blogs, setBlogs] = useState<Blog[]>([]);
@@ -10,99 +11,47 @@ export const Blogs: React.FC = () => {
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    const fetchBlogs = async () => {
+    const controller = new AbortController();
+    const load = async () => {
       try {
-        setLoading(true);
-        const response = await fetch(BLOG_API_URL);
-        if (!response.ok) throw new Error("Failed to fetch blogs");
-        const data = await response.json();
-        setBlogs(data);
-        setError(null);
-      } catch (err) {
-        setError(err instanceof Error ? err.message : "Error fetching blogs");
-        setBlogs([]);
+        const response = await fetch(BLOG_API_URL, { signal: controller.signal });
+        if (!response.ok) throw new Error("The article feed is currently unavailable.");
+        const data: Blog[] = await response.json();
+        setBlogs(Array.isArray(data) ? data : []);
+      } catch (caught) {
+        if (caught instanceof DOMException && caught.name === "AbortError") return;
+        setError(caught instanceof Error ? caught.message : "The article feed is currently unavailable.");
       } finally {
-        setLoading(false);
+        if (!controller.signal.aborted) setLoading(false);
       }
     };
-
-    fetchBlogs();
+    void load();
+    return () => controller.abort();
   }, []);
 
-  const openBlog = (url: string) => {
-    window.open(url, "_blank", "noopener,noreferrer");
-  };
-
   return (
-    <section id="blogs" className="blogs">
-      <div className="container">
-        <h2 className="section-title">Latest Articles</h2>
-        <p className="section-subtitle">
-          Thoughts on web development, architecture, and technology
-        </p>
-
-        {loading && (
-          <div className="blogs-loading">
-            <div className="loading-spinner"></div>
-            <p>Loading latest articles...</p>
-          </div>
-        )}
-
-        {error && (
-          <div className="blogs-error">
-            <p>Unable to load blogs at the moment. Please check back later!</p>
-          </div>
-        )}
-
-        {!loading && blogs.length > 0 && (
-          <div className="blogs-grid">
-            {blogs.slice(0, 6).map((blog) => (
-              <article
-                key={blog._id}
-                className="blog-card"
-                onClick={() => openBlog(blog.guid)}
-              >
-                <div className="blog-image-wrapper">
-                  <img
-                    src={blog.image}
-                    alt={blog.title}
-                    className="blog-image"
-                  />
-                  <div className="blog-overlay">
-                    <button className="read-more-btn">Read Article</button>
-                  </div>
-                </div>
-
-                <div className="blog-content">
-                  <h3 className="blog-title">{blog.title}</h3>
-                  <div className="blog-meta">
-                    <span className="blog-author">{blog.creator}</span>
-                    <span className="blog-date">{blog.pubDate}</span>
-                  </div>
-                </div>
-              </article>
-            ))}
-          </div>
-        )}
-
-        {!loading && blogs.length === 0 && !error && (
-          <div className="blogs-empty">
-            <p>No articles available yet. Check back soon!</p>
-          </div>
-        )}
-
-        {blogs.length > 0 && (
-          <div className="blogs-cta">
-            <a
-              href="https://medium.com/@prateekjena7733"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="view-all-btn"
-            >
-              View All Articles on Medium →
+    <section className="page-section blog-page">
+      <div className="content-shell reference-page-content blog-content-width">
+        <header className="reference-heading">
+          <p className="terminal-kicker">prateek@linux:~$ ls ./blog</p>
+          <h1>Blog<span>.</span></h1>
+          <p>Thoughts on engineering, tools and systems.</p>
+        </header>
+        <div className="article-list-window">
+          <div className="article-window-title"><span>Latest articles</span><a href="https://medium.com/@prateekjena7733" target="_blank" rel="noopener noreferrer">View all posts ↗</a></div>
+          {loading && <div className="article-state"><span className="status-spinner" />Loading articles…</div>}
+          {error && <div className="article-state"><h2>Articles temporarily unavailable</h2><p>{error}</p></div>}
+          {!loading && !error && blogs.length === 0 && <div className="article-state"><h2>No published articles yet</h2><p>New writing will appear here from the connected feed.</p></div>}
+          {!loading && blogs.length > 0 && blogs.map((blog) => (
+            <a className="article-row" href={blog.guid} target="_blank" rel="noopener noreferrer" key={blog._id}>
+              <span className="article-file-icon" aria-hidden="true">≡</span>
+              <div className="article-main"><h2>{blog.title}</h2><span>by {blog.creator}</span></div>
+              <div className="article-meta"><time dateTime={blog.isoDate}>{formatDate(blog.isoDate)}</time><span>Read on Medium</span></div>
+              <div className="article-tags"><span>Engineering</span><span>Medium</span></div>
+              <span className="article-arrow" aria-hidden="true">↗</span>
             </a>
-          </div>
-        )}
+          ))}
+        </div>
       </div>
     </section>
   );
