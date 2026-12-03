@@ -4,11 +4,8 @@
   "description": "A new React app with Webpack setup",
   "main": "index.js",
   "scripts": {
-    "prestart": "node scripts/ingest-public-sources.cjs",
     "start": "webpack serve --config ./webpack/webpack.dev.js",
-    "prebuild": "node scripts/ingest-public-sources.cjs",
-    "build": "webpack build --config ./webpack/webpack.prod.js",
-    "test": "vitest run"
+    "build": "webpack build --config ./webpack/webpack.prod.js"
   },
   "dependencies": {
     "@react-pdf-viewer/core": "^3.12.0",
@@ -30,13 +27,11 @@
     "compression-webpack-plugin": "^12.0.0",
     "copy-webpack-plugin": "^14.0.0",
     "css-loader": "^7.1.5",
-    "dotenv": "^18.0.10",
     "html-webpack-plugin": "^5.6.8",
     "react-refresh": "^0.18.0",
     "style-loader": "^4.0.0",
     "ts-loader": "^9.6.2",
     "typescript": "^5.7.3",
-    "vitest": "^5.1.2",
     "webpack": "^5.110.3",
     "webpack-cli": "^7.2.3",
     "webpack-dev-server": "^6.0.0",

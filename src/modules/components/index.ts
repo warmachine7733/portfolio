@@ -5,4 +5,4 @@ export { Experience } from "./Experience";
 export { Projects } from "./Projects";
 export { Blogs } from "./Blogs";
 export { Footer } from "./Footer";
-export { Contact } from "./Contact";
+export { Resume } from "./Resume";
