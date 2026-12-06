@@ -1,4 +1,5 @@
 import React from "react";
+import { Analytics } from "@vercel/analytics/react";
 import {
   Navigation,
   Hero,
@@ -29,6 +30,7 @@ const App: React.FC = () => {
         <Resume />
       </main>
       <Footer />
+      <Analytics />
     </div>
   );
 };
