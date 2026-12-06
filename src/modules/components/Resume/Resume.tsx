@@ -1,42 +1,49 @@
-import React, { useState } from "react";
-import { Worker, Viewer } from "@react-pdf-viewer/core";
-import { defaultLayoutPlugin } from "@react-pdf-viewer/default-layout";
-import "@react-pdf-viewer/core/lib/styles/index.css";
-import "@react-pdf-viewer/default-layout/lib/styles/index.css";
+import React, { Suspense, lazy, useEffect, useState } from "react";
 import "./Resume.css";
+
+// The PDF viewer (and the resume bytes) load only when the preview is opened
+const ResumeViewer = lazy(() => import("./ResumeViewer"));
+
+const RESUME_URL = "/Prateek-Jena-Resume.pdf";
 
 export const Resume: React.FC = () => {
   const [isViewerOpen, setIsViewerOpen] = useState(false);
-  const layoutPlugin = defaultLayoutPlugin();
+
+  useEffect(() => {
+    if (!isViewerOpen) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setIsViewerOpen(false);
+    };
+    document.addEventListener("keydown", onKey);
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.body.style.overflow = "";
+    };
+  }, [isViewerOpen]);
 
   return (
-    <section id="resume" className="resume">
-      <div className="container resume-content">
-        <div className="resume-copy">
-          <p className="resume-eyebrow">Keep the conversation going</p>
-          <h2 className="resume-title">A closer look at my work.</h2>
-          <p className="resume-description">
-            Download my resume for a concise overview of my experience,
-            technical strengths, and the products I have helped build.
-          </p>
-        </div>
-        <div className="resume-actions">
-          <button
-            type="button"
-            className="resume-view"
-            onClick={() => setIsViewerOpen((isOpen) => !isOpen)}
-          >
-            {isViewerOpen ? "Close Resume" : "View Resume"}
-          </button>
-          <a
-            href="/Prateek-Jena-Resume.pdf"
-            download="Prateek-Jena-Resume.pdf"
-            className="resume-download"
-          >
-            Download Resume
-          </a>
+    <section id="resume" className="resume section">
+      <div className="container">
+        <div className="resume-content glow-card reveal">
+          <div className="resume-copy">
+            <p className="section-label"><span className="num">07</span> / Resume</p>
+            <h2 className="resume-title">The one-page version.</h2>
+            <p className="resume-description">
+              A concise overview of my experience, technical strengths and the products I've helped build.
+            </p>
+          </div>
+          <div className="resume-actions">
+            <button type="button" className="btn btn-ghost" onClick={() => setIsViewerOpen(true)}>
+              Preview
+            </button>
+            <a href={RESUME_URL} download="Prateek-Jena-Resume.pdf" className="btn btn-primary">
+              Download PDF <span className="arrow" aria-hidden="true">↓</span>
+            </a>
+          </div>
         </div>
       </div>
+
       {isViewerOpen && (
         <div
           className="resume-modal"
@@ -46,21 +53,22 @@ export const Resume: React.FC = () => {
           onClick={() => setIsViewerOpen(false)}
         >
           <div className="resume-modal-content" onClick={(event) => event.stopPropagation()}>
-            <button
-              type="button"
-              className="resume-modal-close"
-              aria-label="Close resume preview"
-              onClick={() => setIsViewerOpen(false)}
-            >
-              Close
-            </button>
+            <div className="resume-modal-bar">
+              <span>Prateek-Jena-Resume.pdf</span>
+              <button
+                type="button"
+                className="resume-modal-close"
+                aria-label="Close resume preview"
+                onClick={() => setIsViewerOpen(false)}
+                autoFocus
+              >
+                ×
+              </button>
+            </div>
             <div className="resume-viewer">
-              <Worker workerUrl="https://unpkg.com/pdfjs-dist@3.11.174/build/pdf.worker.min.js">
-                <Viewer
-                  fileUrl="/Prateek-Jena-Resume.pdf"
-                  plugins={[layoutPlugin]}
-                />
-              </Worker>
+              <Suspense fallback={<div className="resume-loading">Loading preview…</div>}>
+                <ResumeViewer />
+              </Suspense>
             </div>
           </div>
         </div>

@@ -27,11 +27,21 @@ module.exports = {
         test: /\.css$/,
         use: ["style-loader", "css-loader"],
       },
+      {
+        // Inlined so the resume preview never requests a .pdf URL, which download
+        // managers (e.g. Internet Download Manager) intercept and answer with an empty 204.
+        test: /\.pdf$/,
+        type: "asset/inline",
+      },
     ],
   },
   plugins: [
     new CopyPlugin({
-      patterns: [{ from: "public", to: ".", globOptions: { ignore: ["**/index.html"] } }],
+      patterns: [
+        { from: "public", to: ".", globOptions: { ignore: ["**/index.html"] } },
+        // Self-host the pdf.js worker so it always matches the installed pdfjs-dist version
+        { from: "node_modules/pdfjs-dist/build/pdf.worker.min.js", to: "pdf.worker.min.js" },
+      ],
     }),
     new HtmlWebpackPlugin({
       template: "./public/index.html",

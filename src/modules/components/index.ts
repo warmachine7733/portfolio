@@ -2,6 +2,7 @@ export { Navigation } from "./Navigation";
 export { Hero } from "./Hero";
 export { About } from "./About";
 export { Experience } from "./Experience";
+export { Certifications } from "./Certifications";
 export { Projects } from "./Projects";
 export { Blogs } from "./Blogs";
 export { Footer } from "./Footer";

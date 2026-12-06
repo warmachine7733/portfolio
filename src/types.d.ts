@@ -29,3 +29,9 @@ declare module '*.svg' {
   const content: string;
   export default content;
 }
+
+// PDFs are inlined by webpack (asset/inline) as data URLs
+declare module '*.pdf' {
+  const content: string;
+  export default content;
+}
