@@ -1,0 +1,24 @@
+.platforms { display: flex; flex-wrap: wrap; gap: 6px; margin: 0.55rem 0 0.7rem; padding: 0; list-style: none; }
+.platform {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 10px; border-radius: 999px;
+  font-family: var(--font-mono, monospace); font-size: 0.72rem; line-height: 1.2;
+  border: 1px solid rgba(255, 255, 255, 0.06); text-decoration: none;
+}
+/* the one you can get: lit and breathing */
+.platform.is-on {
+  color: #fff1e0; border-color: rgba(255, 150, 60, 0.9);
+  background: rgba(255, 138, 43, 0.2);
+  animation: platform-glow 2.6s ease-in-out infinite;
+}
+.platform.is-on svg { color: #ffb86b; filter: drop-shadow(0 0 4px rgba(255, 150, 60, 0.9)); }
+a.platform.is-on:hover, a.platform.is-on:focus-visible { background: rgba(255, 138, 43, 0.34); color: #fff; }
+@keyframes platform-glow {
+  0%, 100% { box-shadow: 0 0 6px rgba(255, 138, 43, 0.35), inset 0 0 6px rgba(255, 138, 43, 0.15); }
+  50% { box-shadow: 0 0 18px rgba(255, 138, 43, 0.75), inset 0 0 10px rgba(255, 138, 43, 0.3); }
+}
+/* the rest: switched off */
+.platform.is-off { color: #8b857c; background: rgba(255, 255, 255, 0.025); border: 1px dashed rgba(255, 255, 255, 0.16); filter: grayscale(1); opacity: 0.8; cursor: default; }
+.platform.is-off svg { opacity: 0.85; }
+.platform-soon { margin-left: 2px; padding: 1px 5px; border-radius: 4px; font-size: 0.6rem; letter-spacing: 0.06em; text-transform: uppercase; color: #6f695f; background: rgba(255, 255, 255, 0.05); }
+@media (prefers-reduced-motion: reduce) { .platform.is-on { animation: none; box-shadow: 0 0 12px rgba(255, 138, 43, 0.5); } }

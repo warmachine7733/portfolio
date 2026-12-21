@@ -1,0 +1,324 @@
+/* Navigation (refs 01/02/05): logo floats top-left, links sit in a dark tab that hangs
+   from the top edge on the right. No full-width bar. */
+.site-nav {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 1000;
+  height: var(--nav-h);
+  pointer-events: none;
+}
+
+/* Legibility once the page scrolls: a soft fade behind the logo, never a hard bar */
+.site-nav::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 -24px;
+  background: linear-gradient(180deg, rgba(5, 6, 7, 0.88), rgba(5, 6, 7, 0.55) 60%, transparent);
+  opacity: 0;
+  transition: opacity 0.35s var(--ease);
+  pointer-events: none;
+}
+
+.site-nav.is-scrolled::before { opacity: 1; }
+
+.site-nav-inner {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  height: 100%;
+  padding: 0 clamp(16px, 4.4vw, 76px) 0 clamp(20px, 13.3vw, 224px);
+}
+
+.site-nav-inner > * { pointer-events: auto; }
+
+.site-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 52px;
+  margin-top: 0;
+  font-family: var(--font-mono);
+  font-size: clamp(1rem, 1.2vw, 1.22rem);
+  font-weight: 500;
+  color: #f1e8da;
+  text-decoration: none;
+  white-space: nowrap;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.8);
+}
+
+.site-logo-tilde { color: var(--amber); }
+.site-logo-cursor { width: 0.62em; height: 1.15em; margin-left: 0; }
+.site-logo:focus-visible { outline: 2px solid var(--amber); outline-offset: 4px; border-radius: 4px; }
+
+/* The hanging tab */
+.site-nav-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(8px, 1.6vw, 26px);
+  height: 56px;
+  padding: 0 clamp(18px, 2.6vw, 44px) 0 clamp(22px, 3.4vw, 56px);
+  list-style: none;
+  border-radius: 0 0 14px 34px;
+  background: linear-gradient(180deg, rgba(10, 10, 11, 0.97), rgba(14, 12, 11, 0.95));
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-top: 0;
+  box-shadow: 0 18px 36px -14px rgba(0, 0, 0, 0.9), inset 0 -1px 0 rgba(255, 160, 80, 0.06);
+}
+
+.site-nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 4px;
+  font-family: var(--font-mono);
+  font-size: clamp(0.88rem, 1.02vw, 1.06rem);
+  color: #e9dfd0;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s;
+}
+
+.site-nav-link::after {
+  content: '';
+  position: absolute;
+  left: 4px;
+  right: 4px;
+  bottom: 4px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--amber);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s var(--ease);
+}
+
+.site-nav-link:hover { color: #fff; }
+.site-nav-link.is-active { color: #fff; }
+.site-nav-link.is-active::after { transform: scaleX(1); }
+.site-nav-link:hover::after { transform: scaleX(0.6); }
+.site-nav-link.is-active:hover::after { transform: scaleX(1); }
+.site-nav-link:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; border-radius: 4px; }
+
+/* Resume: a small document icon at the end of the tab */
+.site-nav-resume-item {
+  display: flex;
+  align-items: center;
+  padding-left: clamp(6px, 1vw, 14px);
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.site-nav-resume {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: #a89d8e;
+  cursor: pointer;
+  transition: color 0.2s, background 0.2s;
+}
+
+.site-nav-resume svg { width: 19px; height: 19px; }
+.site-nav-resume:hover { color: var(--amber-soft); background: rgba(255, 140, 50, 0.08); }
+.site-nav-resume:focus-visible { outline: 2px solid var(--amber); outline-offset: 1px; }
+
+/* ---------- Mobile (ref 05) ---------- */
+.site-nav-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  width: 44px;
+  height: 44px;
+  margin-right: -8px;
+  padding: 0 9px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  cursor: pointer;
+}
+
+.site-nav-toggle span {
+  display: block;
+  height: 2px;
+  border-radius: 2px;
+  background: #f1e8da;
+  transition: transform 0.3s var(--ease), opacity 0.2s;
+}
+
+.site-nav-toggle:focus-visible { outline: 2px solid var(--amber); }
+
+.site-nav.is-open .site-nav-toggle span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+.site-nav.is-open .site-nav-toggle span:nth-child(2) { opacity: 0; }
+.site-nav.is-open .site-nav-toggle span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+.site-menu {
+  position: fixed;
+  inset: var(--nav-h) 0 0;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  pointer-events: auto;
+  background:
+    radial-gradient(420px 320px at 100% 78%, rgba(255, 130, 40, 0.16), transparent 65%),
+    radial-gradient(500px 300px at 0% 20%, rgba(40, 90, 110, 0.12), transparent 70%),
+    linear-gradient(180deg, #0b0d0f, #0a0908 70%, #0c0907);
+}
+
+.site-menu[hidden] { display: none; }
+
+.site-menu-inner {
+  padding: 18px 22px 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin: 0 20px;
+  padding-inline: 0;
+}
+
+.site-menu-list {
+  list-style: none;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.site-menu-list li {
+  animation: page-in 0.4s var(--ease) both;
+  animation-delay: var(--delay, 0ms);
+}
+
+.site-menu-link {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  width: 100%;
+  min-height: 48px;
+  padding: 2px 18px;
+  border: 0;
+  border-left: 3px solid transparent;
+  border-radius: 4px 8px 8px 4px;
+  background: none;
+  font-family: var(--font-mono);
+  font-size: 1.22rem;
+  text-align: left;
+  color: #f1e8da;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.site-menu-link svg { color: #cfc6b8; flex: none; }
+
+.site-menu-link.is-active {
+  border-left-color: var(--amber);
+  background: linear-gradient(90deg, rgba(255, 130, 40, 0.2), rgba(255, 130, 40, 0.08));
+}
+
+.site-menu-link.is-active svg { color: var(--amber); }
+.site-menu-link:focus-visible { outline: 2px solid var(--amber); outline-offset: -2px; }
+
+.site-menu-focus { padding: 20px 18px 8px 22px; }
+
+.site-menu-focus h2 {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-family: var(--font-mono);
+  font-size: 1.05rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: #f1e8da;
+}
+
+.site-menu-focus ul {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+  list-style: none;
+}
+
+.site-menu-focus li {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding-left: 2px;
+  font-family: var(--font-mono);
+  font-size: 0.98rem;
+  color: #e2d9cb;
+}
+
+.site-menu-check {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  flex: none;
+  border: 1.5px solid #8f857a;
+  border-radius: 3px;
+  color: #1a0d03;
+}
+
+.site-menu-focus li.is-done .site-menu-check { border-color: var(--amber); background: var(--amber); }
+
+/* The desk at the bottom: books on the left, the clock on the right */
+.site-menu-desk {
+  position: relative;
+  flex: none;
+  height: 220px;
+  margin-top: auto;
+  overflow: hidden;
+}
+
+.site-menu-desk-top {
+  position: absolute;
+  inset: auto 0 0;
+  height: 70px;
+  background:
+    linear-gradient(180deg, rgba(255, 150, 70, 0.22), transparent 6px),
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.12) 0 2px, transparent 2px 38px),
+    linear-gradient(180deg, #4a2d17, #2a180c 60%, #170d06);
+  box-shadow: 0 -10px 30px -10px rgba(255, 130, 40, 0.3);
+}
+
+.site-menu-books {
+  position: absolute;
+  left: 8%;
+  bottom: 52px;
+  z-index: 1;
+  width: min(48%, 230px);
+  height: auto;
+}
+
+.site-menu-clock {
+  position: absolute;
+  right: 8%;
+  bottom: 56px;
+  z-index: 1;
+  width: min(34%, 160px);
+  height: auto;
+}
+
+@media (max-width: 860px) {
+  .site-nav-inner {
+    align-items: center;
+    padding: 0 20px;
+  }
+
+  .site-nav::before { inset: 0; }
+  .site-nav.is-scrolled::before,
+  .site-nav.is-open::before { opacity: 1; background: rgba(8, 8, 9, 0.94); }
+
+  .site-nav-links { display: none; }
+  .site-nav-toggle { display: flex; }
+  .site-logo { height: auto; font-size: 1.15rem; }
+}
+
+@media (min-width: 861px) {
+  .site-menu { display: none !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-menu-list li { animation: none; }
+}

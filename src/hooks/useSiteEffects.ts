@@ -7,11 +7,15 @@ import { useEffect } from "react";
  */
 export const useSiteEffects = () => {
   useEffect(() => {
+    // Elements already revealed. React re-renders (e.g. "Show more" toggling a class) rewrite
+    // className and drop `is-visible`; we put it back so revealed content never vanishes again.
+    const revealed = new WeakSet<Element>();
     const reveal = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             entry.target.classList.add("is-visible");
+            revealed.add(entry.target);
             reveal.unobserve(entry.target);
           }
         });
@@ -23,8 +27,16 @@ export const useSiteEffects = () => {
       document.querySelectorAll(".reveal:not(.is-visible)").forEach((el) => reveal.observe(el));
     observeAll();
 
-    const mutations = new MutationObserver(observeAll);
-    mutations.observe(document.body, { childList: true, subtree: true });
+    const mutations = new MutationObserver((records) => {
+      records.forEach((record) => {
+        const el = record.target as Element;
+        if (record.type === "attributes" && revealed.has(el) && !el.classList.contains("is-visible")) {
+          el.classList.add("is-visible");
+        }
+      });
+      observeAll();
+    });
+    mutations.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["class"] });
 
     const onPointerMove = (event: PointerEvent) => {
       const card = (event.target as Element | null)?.closest?.(".glow-card") as HTMLElement | null;

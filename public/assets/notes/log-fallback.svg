@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Illustration: sonar sweep over a dark reef">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a5a78"/>
+      <stop offset="0.55" stop-color="#04263a"/>
+      <stop offset="1" stop-color="#02121b"/>
+    </linearGradient>
+    <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bff4ff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#bff4ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.62" r="0.5">
+      <stop offset="0" stop-color="#3cc8dc" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#3cc8dc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#sea)"/>
+  <g fill="url(#ray)">
+    <path d="M140 0h40L120 300H90z"/><path d="M300 0h28L300 280h-34z"/><path d="M470 0h46L560 320h-40z"/>
+  </g>
+  <rect width="640" height="360" fill="url(#glow)"/>
+  <!-- sonar rings -->
+  <g fill="none" stroke="#3cc8dc" stroke-opacity="0.35">
+    <circle cx="320" cy="210" r="40"/><circle cx="320" cy="210" r="80" stroke-opacity="0.22"/>
+    <circle cx="320" cy="210" r="120" stroke-opacity="0.14"/><circle cx="320" cy="210" r="160" stroke-opacity="0.08"/>
+  </g>
+  <path d="M320 210L455 140A160 160 0 0 1 478 196z" fill="#3cc8dc" fill-opacity="0.12"/>
+  <circle cx="320" cy="210" r="3" fill="#ff8a2b"/>
+  <!-- fish -->
+  <g fill="#9fe6f2" fill-opacity="0.55">
+    <path d="M190 120q14-8 28 0q-14 8-28 0zm28 0l8-6v12z"/>
+    <path d="M230 138q10-6 20 0q-10 6-20 0zm20 0l6-4v8z"/>
+    <path d="M420 92q12-7 24 0q-12 7-24 0zm24 0l7-5v10z"/>
+  </g>
+  <!-- reef silhouette -->
+  <path d="M0 360V300q30-30 50-6q12-40 34-8q20-34 40 2q26-18 44 8q30-36 60-2q18-22 40 4q34-26 60 4q22-30 50-2q20-24 46 6q28-32 56-2q24-20 50 4q26-36 56-4q24-18 54 6V360z" fill="#01090f"/>
+  <g stroke="#ff8a2b" stroke-opacity="0.55" stroke-width="2" fill="none" stroke-linecap="round">
+    <path d="M96 330v-26m0 10l-10-10m10 4l9-12"/><path d="M520 334v-30m0 12l-12-12m12 6l10-14"/>
+  </g>
+  <!-- log stamp -->
+  <g font-family="JetBrains Mono, Consolas, monospace" font-size="13" fill="#ffb86b" fill-opacity="0.85">
+    <text x="24" y="34">RESEARCH LOG</text>
+    <text x="24" y="52" fill="#a89d8e" font-size="11">illustration</text>
+  </g>
+  <rect x="0.5" y="0.5" width="639" height="359" fill="none" stroke="#ff8a2b" stroke-opacity="0.25"/>
+</svg>

@@ -35,3 +35,9 @@ declare module '*.pdf' {
   const content: string;
   export default content;
 }
+
+// Audio inlined by webpack (asset/inline) as a data URL; loaded through a lazy import
+declare module '*.wav' {
+  const content: string;
+  export default content;
+}

@@ -1,179 +1,1462 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 7 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 2
+/Kids [ 3 0 R 12 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Contents 22 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 24 0 R 25 0 R 26 0 R 27 0 R ]
 >>
 endobj
 4 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (mailto:prateikjena@outlook.com)
->> /Border [ 0 0 0 ] /Rect [ 321.0648 748.7898 422.7378 759.5898 ] /Subtype /Link /Type /Annot
+/Length 10180
 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 48 773.8898 cm
+q
+.105882 .164706 .290196 rg
+BT 1 0 0 1 0 4 Tm /F2 22 Tf 26 TL 120.6958 0 Td (PRATEEK KUMAR JENA) Tj T* -120.6958 0 Td ET
+Q
+Q
+q
+1 0 0 1 48 771.8898 cm
+Q
+q
+1 0 0 1 48 759.5898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 9 Tf 12.3 TL 46.4583 0 Td (Lead Frontend Engineer | React | TypeScript | Micro Frontends | Payments | AI-Assisted Development) Tj T* -46.4583 0 Td ET
+Q
+Q
+q
+1 0 0 1 48 747.2898 cm
+q
+BT 1 0 0 1 0 3.3 Tm 124.5378 0 Td 12.3 TL /F1 9 Tf 0 0 0 rg (Bengaluru, India | +91-8123888117 | ) Tj .133333 .333333 .643137 rg (prateikjena@outlook.com) Tj T* -124.5378 0 Td ET
+Q
+Q
+q
+1 0 0 1 48 734.9898 cm
+q
+BT 1 0 0 1 0 3.3 Tm 86.8908 0 Td 12.3 TL /F1 9 Tf 0 0 0 rg (LinkedIn: ) Tj .133333 .333333 .643137 rg (linkedin.com/in/prateek-jena-5205032b1) Tj 0 0 0 rg ( | Portfolio: ) Tj .133333 .333333 .643137 rg (prateekio.vercel.app) Tj T* -86.8908 0 Td ET
+Q
+Q
+q
+1 0 0 1 48 713.9898 cm
+q
+.105882 .164706 .290196 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 712.1898 cm
+q
+.8 w
+1 J
+.105882 .164706 .290196 RG
+n 0 0 m 499.2756 0 l S
+Q
+Q
+q
+1 0 0 1 48 651.1898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 49.2 Tm /F1 8.8 Tf 11.6 TL (Lead Frontend Engineer with 8+ years of experience building React and TypeScript products in payments, banking, telecom,) Tj T* (and enterprise software. Leads frontend architecture for Paymentus integrations at NTT DATA, where a Module Federation) Tj T* (platform of 4 applications lets 4+ teams release independently. Earlier built retail-banking payment flows \(FD, IMPS, NEFT\) at) Tj T* (DBS. Also covers production support during releases, and uses AI coding tools \(Claude, GitHub Copilot, Gemini\) for scaffolding,) Tj T* (tests, and documentation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 630.1898 cm
+q
+.105882 .164706 .290196 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 628.3898 cm
+q
+.8 w
+1 J
+.105882 .164706 .290196 RG
+n 0 0 m 499.2756 0 l S
+Q
+Q
+q
+1 0 0 1 48 613.7898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (Frontend:) Tj /F1 8.8 Tf ( React, React Native, TypeScript, Next.js, JavaScript, SCSS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 602.1898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (Architecture:) Tj /F1 8.8 Tf ( Micro Frontends, Module Federation, Webpack, Design Systems, Shared Component Libraries, Storybook) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 590.5898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (State & Data:) Tj /F1 8.8 Tf ( Redux, Redux-Saga, Redux-Thunk, TanStack Query, Context API, RxJS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 578.9898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (AI & Prompting:) Tj /F1 8.8 Tf ( Prompt Engineering, AI-Assisted Development, Context Engineering, Claude, GitHub Copilot, Gemini) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 567.3898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (Testing:) Tj /F1 8.8 Tf ( Jest, React Testing Library, Cypress, Playwright) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 555.7898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (Monitoring & Support:) Tj /F1 8.8 Tf ( Dynatrace, Azure Dashboards, Production Support, Hypercare, Incident Triage) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 544.1898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (Backend & Cloud:) Tj /F1 8.8 Tf ( Node.js, Express, AWS \(Lambda, S3, CloudFront, CloudWatch, IAM\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 532.5898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (Engineering:) Tj /F1 8.8 Tf ( Git, CI/CD, Linux, Performance Optimization, Accessibility, Code Review, Mentoring) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 511.5898 cm
+q
+.105882 .164706 .290196 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (WORK EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 509.7898 cm
+q
+.8 w
+1 J
+.105882 .164706 .290196 RG
+n 0 0 m 499.2756 0 l S
+Q
+Q
+q
+1 0 0 1 48 494.2898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (Lead Engineer - Launch by NTT DATA | Feb 2024 - Present) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 458.6898 cm
+q
+BT 1 0 0 1 3 26.0 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 26.0 Tm /F1 8.8 Tf 11.6 TL (Lead frontend architecture for integrating the Paymentus billing platform into enterprise utility products across several client) Tj T* (accounts. Mentor a team of 4 frontend developers and take part in architecture decisions, design reviews, and code-review) Tj T* (standards.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 446.2898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Architected a Module Federation platform of 4 applications that 4+ teams build and deploy independently.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 433.8898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Modernized the Webpack build pipeline and dependency graph for faster builds and steadier CI.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 421.4898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Built a shared component library and design system, documented in Storybook and used across the teams.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 397.4898 cm
+q
+BT 1 0 0 1 3 14.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 14.4 Tm /F1 8.8 Tf 11.6 TL (Reached 90+ Lighthouse scores for performance, accessibility, and best practices; cut bundle size with code splitting and) Tj T* (compression.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 373.4898 cm
+q
+BT 1 0 0 1 3 14.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 14.4 Tm /F1 8.8 Tf 11.6 TL (Support live releases and hypercare: watch Dynatrace and Azure dashboards for errors and slowdowns, and work incidents) Tj T* (through with backend, QA, and support teams.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 349.4898 cm
+q
+BT 1 0 0 1 3 14.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 14.4 Tm /F1 8.8 Tf 11.6 TL (Use Claude, GitHub Copilot, and Gemini for component scaffolding, test generation, and documentation, and share the) Tj T* (prompt patterns that work with the team.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 336.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F3 8.8 Tf 11.6 TL (Tech: React, TypeScript, TanStack Query, Redux, Module Federation, Webpack, Storybook, Playwright, SCSS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 321.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (Frontend Engineer - Development Bank of Singapore \(DBS\) | May 2022 - Jan 2024) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 308.9898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Built and maintained retail internet-banking payment flows \(FD, IMPS, NEFT\) used in production by bank customers.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 296.5898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Led the Webpack 3 to Webpack 5 migration, cutting build times by 35% and making CI more stable.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 272.5898 cm
+q
+BT 1 0 0 1 3 14.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 14.4 Tm /F1 8.8 Tf 11.6 TL (Led the JavaScript-to-TypeScript migration across several modules, reducing runtime defects and making the code easier to) Tj T* (maintain.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 260.1898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Worked with security, QA, and backend teams on production reliability and regulatory compliance for banking flows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 247.5898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F3 8.8 Tf 11.6 TL (Tech: React, Redux, Context API, TypeScript, SASS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 232.0898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (Frontend Engineer - Cognizant \(Client: Verizon\) | Jul 2020 - Mar 2022) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 219.6898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Built customer authentication and digital engagement flows for Verizon's customer-facing platforms.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 207.2898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Improved navigation performance and onboarding through routing optimization and reusable UI architecture.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 183.2898 cm
+q
+BT 1 0 0 1 3 14.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 14.4 Tm /F1 8.8 Tf 11.6 TL (Delivered API integrations, a reusable form-validation system, and accessibility improvements across customer-facing) Tj T* (applications.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 170.6898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F3 8.8 Tf 11.6 TL (Tech: React, Redux, Redux-Saga) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 155.1898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (Full Stack Developer - Sparity | Jul 2019 - May 2020) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 142.7898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Built scalable multi-module dashboards using React, Node.js, and Express.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 130.3898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Improved real-time data synchronization and state management using RxJS patterns.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 117.7898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F3 8.8 Tf 11.6 TL (Tech: React, RxJS, Node.js, Express) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 102.2898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (Frontend Developer - PeopleLink Unified Communications | Sep 2017 - Nov 2018) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 89.8898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Developed conferencing UI components and deployment automation for enterprise communication products.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 77.4898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Contributed to Linux deployment pipelines and cloud dashboard integrations across AWS and Azure.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 64.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F3 8.8 Tf 11.6 TL (Tech: React, JavaScript, Linux, AWS, Azure) Tj T* ET
+Q
+Q
+
+endstream
 endobj
 5 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://linkedin.com/in/prateek-jena-5205032b1)
->> /Border [ 0 0 0 ] /Rect [ 173.9148 736.4898 333.9888 747.2898 ] /Subtype /Link /Type /Annot
+/F1 6 0 R
+/F2 7 0 R
+/F3 8 0 R
 >>
 endobj
 6 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://prateekio.vercel.app)
->> /Border [ 0 0 0 ] /Rect [ 379.3488 736.4898 460.3848 747.2898 ] /Subtype /Link /Type /Annot
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 7 0 obj
 <<
-/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R ] /Contents 20 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 19 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 9 0 obj
 <<
+/Type /Annot
+/Subtype /Link
+/Rect [ 321.0648 748.7898 422.7378 759.5898 ]
+/Border [ 0 0 0 ]
 /A <<
-/S /URI /Type /Action /URI (https://github.com/warmachine7733/interceptor-extension)
->> /Border [ 0 0 0 ] /Rect [ 94.2784 479.1298 291.3808 489.6898 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (mailto\072prateikjena\100outlook\056com)
+>>
+/P 3 0 R
 >>
 endobj
 10 0 obj
 <<
+/Type /Annot
+/Subtype /Link
+/Rect [ 173.9148 736.4898 333.9888 747.2898 ]
+/Border [ 0 0 0 ]
 /A <<
-/S /URI /Type /Action /URI (https://chromewebstore.google.com/detail/local-api-mock/cnbebghfccibfmnnmekgmgffnkjjcfij)
->> /Border [ 0 0 0 ] /Rect [ 298.5616 479.1298 439.8984 489.6898 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057linkedin\056com\057in\057prateek\055jena\0555205032b1)
+>>
+/P 3 0 R
 >>
 endobj
 11 0 obj
 <<
+/Type /Annot
+/Subtype /Link
+/Rect [ 379.3488 736.4898 460.3848 747.2898 ]
+/Border [ 0 0 0 ]
 /A <<
-/S /URI /Type /Action /URI (https://github.com/warmachine7733/wp-react-cli)
->> /Border [ 0 0 0 ] /Rect [ 94.2784 443.5298 254.192 454.0898 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057prateekio\056vercel\056app)
+>>
+/P 3 0 R
 >>
 endobj
 12 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://npmjs.com/package/wp-react-cli)
->> /Border [ 0 0 0 ] /Rect [ 283.3816 443.5298 409.0544 454.0898 ] /Subtype /Link /Type /Annot
+/Contents 23 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 28 0 R 29 0 R 30 0 R 31 0 R 32 0 R 33 0 R 34 0 R 35 0 R ]
 >>
 endobj
 13 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://github.com/warmachine7733/pkg-json-trails)
->> /Border [ 0 0 0 ] /Rect [ 94.2784 407.9298 263.9776 418.4898 ] /Subtype /Link /Type /Annot
+/Length 4405
 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 48 792.8898 cm
+q
+.105882 .164706 .290196 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (PERSONAL PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 791.0898 cm
+q
+.8 w
+1 J
+.105882 .164706 .290196 RG
+n 0 0 m 499.2756 0 l S
+Q
+Q
+q
+1 0 0 1 48 718.4898 cm
+q
+BT 1 0 0 1 3 60.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 60.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (FRAME \(Cross-Platform Personal Media App\)) Tj /F1 8.8 Tf ( - Built a media app for iOS, iPadOS, macOS, and Windows \(Android) Tj T* (planned\) that streams self-hosted SMB libraries over LAN or Tailscale and scans media from the local device filesystem.) Tj T* (Unified media identity across LAN and Tailscale endpoints to prevent duplicate content and playback state; server-scoped) Tj T* (movie, TV, anime, and custom libraries with persistent metadata and progress; background TMDB metadata and English) Tj T* (subtitle enrichment that never blocks library discovery; native playback via AVFoundation and Media Foundation with) Tj T* (FFmpeg-backed processing.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 706.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Tech: React Native, TypeScript, SMB, FFmpeg, TMDB, Tailscale. Built with Claude, GitHub Copilot, and Gemini.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 682.8898 cm
+q
+BT 1 0 0 1 3 14.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 14.4 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (Local API Mock \(Chrome Extension\)) Tj /F1 8.8 Tf ( - Published Chrome extension for intercepting and mocking API responses locally) Tj T* (during development, with request/response editing, persistence, and an enable/disable toggle.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 671.2898 cm
+q
+BT 1 0 0 1 14 2.8 Tm 11.6 TL /F1 8.8 Tf 0 0 0 rg (GitHub: ) Tj .133333 .333333 .643137 rg (github.com/warmachine7733/interceptor-extension) Tj 0 0 0 rg ( | ) Tj .133333 .333333 .643137 rg (Chrome Web Store: Local API Mock) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 647.2898 cm
+q
+BT 1 0 0 1 3 14.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 14.4 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (wp-react-cli \(Webpack React CLI Toolkit\)) Tj /F1 8.8 Tf ( - Published npm CLI for scaffolding React projects with a pre-optimized) Tj T* (Webpack configuration.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 635.6898 cm
+q
+BT 1 0 0 1 14 2.8 Tm 11.6 TL /F1 8.8 Tf 0 0 0 rg (GitHub: ) Tj .133333 .333333 .643137 rg (github.com/warmachine7733/wp-react-cli) Tj 0 0 0 rg ( | npm: ) Tj .133333 .333333 .643137 rg (npmjs.com/package/wp-react-cli) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 611.6898 cm
+q
+BT 1 0 0 1 3 14.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 14.4 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (Package Version Tracker) Tj /F1 8.8 Tf ( - React and Redux dashboard that tracks package versions across multiple projects, detects) Tj T* (updates automatically, and analyzes dependencies.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 600.0898 cm
+q
+BT 1 0 0 1 14 2.8 Tm 11.6 TL /F1 8.8 Tf 0 0 0 rg (GitHub: ) Tj .133333 .333333 .643137 rg (github.com/warmachine7733/pkg-json-trails) Tj 0 0 0 rg ( | Live: ) Tj .133333 .333333 .643137 rg (pkg-json-trails.vercel.app) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 579.0898 cm
+q
+.105882 .164706 .290196 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 577.2898 cm
+q
+.8 w
+1 J
+.105882 .164706 .290196 RG
+n 0 0 m 499.2756 0 l S
+Q
+Q
+q
+1 0 0 1 48 562.6898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (B.Tech - Government College of Engineering, Keonjhar, Odisha, India) Tj /F1 8.8 Tf ( | Mar 2012 - Mar 2016 | CGPA: 7.3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 549.5898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (12th \(Higher Secondary\)) Tj /F1 8.8 Tf ( | Mar 2010 - Mar 2012 | 80%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 536.4898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (10th \(Secondary\)) Tj /F1 8.8 Tf ( | Mar 2010 | 88%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 515.4898 cm
+q
+.105882 .164706 .290196 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (CERTIFICATIONS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 513.6898 cm
+q
+.8 w
+1 J
+.105882 .164706 .290196 RG
+n 0 0 m 499.2756 0 l S
+Q
+Q
+q
+1 0 0 1 48 499.0898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (Build incredibly scalable apps with a microfrontend architecture) Tj /F1 8.8 Tf ( | Udemy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 485.9898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F1 8.8 Tf 0 0 0 rg (Certificate of Completion | Credential: ) Tj .133333 .333333 .643137 rg (UC-06aef201-4cb4-4986-a3e0-7246dee76e0d) Tj T* ET
+Q
+Q
+
+endstream
 endobj
 14 0 obj
 <<
+/Type /Annot
+/Subtype /Link
+/Rect [ 94.2784 672.3298 291.3808 682.8898 ]
+/Border [ 0 0 0 ]
 /A <<
-/S /URI /Type /Action /URI (https://pkg-json-trails.vercel.app)
->> /Border [ 0 0 0 ] /Rect [ 292.1904 407.9298 389.9936 418.4898 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057warmachine7733\057interceptor\055extension)
+>>
+/P 12 0 R
 >>
 endobj
 15 0 obj
 <<
+/Type /Annot
+/Subtype /Link
+/Rect [ 298.5616 672.3298 439.8984 682.8898 ]
+/Border [ 0 0 0 ]
 /A <<
-/S /URI /Type /Action /URI (https://www.udemy.com/certificate/UC-06aef201-4cb4-4986-a3e0-7246dee76e0d/)
->> /Border [ 0 0 0 ] /Rect [ 236.5928 306.9298 417.5824 317.4898 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057chromewebstore\056google\056com\057detail\057local\055api\055mock\057cnbebghfccibfmnnmekgmgffnkjjcfij)
+>>
+/P 12 0 R
 >>
 endobj
 16 0 obj
 <<
-/Annots [ 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R ] /Contents 21 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 19 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/Type /Annot
+/Subtype /Link
+/Rect [ 94.2784 636.7298 254.192 647.2898 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057warmachine7733\057wp\055react\055cli)
+>>
+/P 12 0 R
 >>
 endobj
 17 0 obj
 <<
-/PageMode /UseNone /Pages 19 0 R /Type /Catalog
+/Type /Annot
+/Subtype /Link
+/Rect [ 283.3816 636.7298 409.0544 647.2898 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057npmjs\056com\057package\057wp\055react\055cli)
+>>
+/P 12 0 R
 >>
 endobj
 18 0 obj
 <<
-/Author (Prateek Kumar Jena) /CreationDate (D:20261205085832+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261205085832+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Prateek Kumar Jena - Resume) /Trapped /False
+/Type /Annot
+/Subtype /Link
+/Rect [ 94.2784 601.1298 263.9776 611.6898 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057warmachine7733\057pkg\055json\055trails)
+>>
+/P 12 0 R
 >>
 endobj
 19 0 obj
 <<
-/Count 2 /Kids [ 8 0 R 16 0 R ] /Type /Pages
+/Type /Annot
+/Subtype /Link
+/Rect [ 292.1904 601.1298 389.9936 611.6898 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057pkg\055json\055trails\056vercel\056app)
+>>
+/P 12 0 R
 >>
 endobj
 20 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 3474
+/Type /Annot
+/Subtype /Link
+/Rect [ 196.5176 487.0298 377.5072 497.5898 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056udemy\056com\057certificate\057UC\05506aef201\0554cb4\0554986\055a3e0\0557246dee76e0d\057)
 >>
-stream
-Gau`V>BA97&q9"FoZNrF5o,dIMp/mT-SaQ;KFjR2CfOf]d_q`b/;]LR@#?&@4VqDja@`u/L(kp'N+Vq_p"(cHki.pTs7J;Na)cLu`WF><q$gFhZNp(>9]j[84L=\*SdWH0A%M*L`@#W@[(:\;[DB3S]jZ*bVEO3JUB0lG1H`o30>O>@Gdn3k4PV!6UFj)n%Rtj_fB3/S?!`NRPKA/rs64oY"_X$WnI(`a"nVa\B6P_\oF\k3`3N"?p6YV#ZX6>[PmdK[3MrPsZsY/e\&AS.kW*6n?o_CWO%(\_n:nt\7O&Tm>-`r^%c?6&&jO;&o5-fWT<gr`EmB%RQePI:jH==<1s3atj(W.rVC]u*!2oITL2eE'8tC1/DH+/*2!n2E-?UlOBD.mi2HukRWFTEE3'*qaP(YjA%@BTc,:MElOk"G'gMpNNZA/.*'[3p(nHV`XIin;&b8JGi&l(4)epl)'r%H@%0TOb^+)bmhX@q$@Ojc*VXW"_PdiEQQ<bTLI2%?G1l\EFhj]3-'=^SGtPuNC=4$o!'hsU3MNkM[X1"H*:PqgU&ifM-?\3ln1@e5n+T8"[aP0tsE3]3AFEb]33Cs(FC^IUDd.t5L:QKH%Pqs\4WH.*9?iu**6c8"/S/>R!oh_qV%IM_Ekp$A=o=)X^"o&1&M7O-A'p':@c#i>ND#PPC!=`\<fD6m=)VMgcK4Y0M5aPhfbA(_4EQa!<>V\%_crL-R.B]N)oj=E]K0-MTg8NWnI6E9XDi#/p2:3[c>5%Z=]4AJgGFS6W,[>l"J>2rHaA2L)!5__B&pJ@H#Q;U7?Jl0BDW<oJmh9m!T$=O88="L+qQ?*DCVZ;K7"bo+)(c*_'nF?u?k&WL&cc67FXXNTaV#][,+c?;S##suFN<GgCQ9kS]53`0'?-%D9me$qi!h-E+"R-\!BHorA=+he@TdiVRTeI%`"Xduo'LJ6Smj2^@2C\'(AHX*[.%glQLASlj$(%1=Z8bXt/RB!_dc/30qEdtQ1W%"h[Td0;\;U1Z-B.Ck'_BQuU<r_4B>DLIc2@El0YlqXB>UJ:@=T+CDqA;.\u0h:?s6/s<p3'AUGe43ii:IE6o%Lk!6"0tRues>l"UeD*h[km2%)csZLI_qh+r/MM5TGkdgjc]?!\ROaK:'^,U@Y#%=$(%GPM;8ie3#*VW-Seh6;]$(1TTQ$4)^?_F.V=K5L,G>Di+b."'-.a>,TNQ_?@);DQCK1C;d.$:8_Lb-bVd[fIl*=!sp265d3PiA!GL%*9^E5p@(ubct!iCeOanGOShQkPaI;GW1'JDMEZ(?Mi"GIgC5oK;%NdeJUk4'88;E<tPHVFTq]peo3$k7Ytmk>!;gp!DPn%NE4TIQW9i-3`;Tf]-:!WbB%GQGD)@uh_L.D.[GeK7(bcPe-c]D(fhoYWGso_X4T#!?\IJeNYoc'*@"r\8XQUgTUa%b<A@Ja6-)#198\krZTo_0g`j%,A]',pCBOhD5*"0VQF2rCTa>&OBc;c*(JE3s_<+D9r&''t>Cc>db8`]s)sb^b;T"=R_I!@(C*,>nob3XF8"bOB?^gLi(5P5.P/a6EI_L@.YIdm_i]mPNQF7a.."SNtBa.3KkrL!'IuuCNE_Ys;W(l`F$pj7C![%'cZ81@84=,oIf$RQtS<+.p*`ad?G.+-N::.X:4$;RfeU7:b",ger?!&k:ENKL*q!*7)Qtl$Ve_Ii)RMl^%dVOUp%I7_B`LXRI]CiPUL-6fC_r$9qhYZPRer%U5\'EBN-S".tc)</rFs$,""trShB5!<LJM+RRe>mg8&e.MXo.Taj)7_'4LYdm>DMc*^*5@PupJI&Sp5VU@e:"3P"9I)hr_\EB=+m3D6LU]Y]ibqn\:u-@?!qa)WZ1Ytf$E[EAV/StLJs@u7XkR:=$qE%G[sC'TBE7;6?VE9_@ui)I*@]i+f!F-2nkgAcECmJDK5N\G5oV=1+dLY)8>QL]Q'm:Y9`#YI0f`cn@.[p4,4a8a65G%'%!`0)6OY[U3Gjh&a%st=Ih0g/jlqXj(u9K>(mZ=q9KFoY'>aPW1#%j86ccH6Z`(PP0Fh_T4f)WcOr#D79<kLktA'4h<qHlq6ApDW6%UJk=sTNJYcF7%sBnSb2^ehG!Rpi=Tk*/Sn"^3,o#R85Ej;]=uICn?b^9<*o6<9C#%!D0RV&UA&]^Td?bS,KFaG8)tluneTe8f&VT1:'9;[Y&SY6Vi7>Mk?`nLC5?tmWao="A=4>:1ae\n#5qSaZB?>5kh:aQjH2aKX,uh[t.P>g"USKg<keN/<OcP`R>E0*L4-kd.fNl+Ele%N$[/jd4VH1HWV"eGY\k/$I=uX]GjCk?#1/cCb&/58VX<o51:n\jS'OqX.)V53JGpYn]RcWTZK!ZT_D"98i8WD!k+VVA9*Hdl^47`[_Ia-Oia)WN\p:=W4oiWak.4+pk$sM+E_5TN]';Y0nM1VV)o*-C!T9rCH8c_O'keR>^Be'4k8(JiEr>:ATi3W8'qd(cjN%jIDIWBB?`UbJj522Vu)1iDm&!pg/:?keC6Ba+[2@l>=##7,0.c\FSOb`@Yd1\7T*_6UFLpJYN0$%Ba@+`;Hl2&/&=>V>t;X>@V<CFHrH.j5E9.5NW/aO\+i,8Yf,Jfh1-Bu[;AtGq+;AF4?cJ)*kf]UF9/nC]9PM&CAE46p-2b_PC1;b*,6<RN&,uc2&h3_%tZYI!OnmAdbL_I%DW/4qan"QX)WZdk#b__$L;h5:=m0UDJJT$@@/lMHYj=7#Ue7XCJ)f_IW)qGoj>q0>2UU1&\\hC=U,K!a)#aCGI(bO;9]0?)ERlUm4/B!>f5uO"'>l+Vu$mA]3/daYJaJ/aQ0#cbO@W'0FI(@Z]$aa5@N&d\p"Y7G[>A\#4%Ml3sg30$ifsU^;-uO6L`$ZpU%h>F)ilOLC,:7T\4K7))c5$';8jW/?Fn.56<Y+O2AEo"U0t^H6%0`C`a<cN3,_Upr_&>LG&],0dXcMUghBfP<>1YE2VJKosM5:8E/#]G.e7tYe2d0u;Tck+Xc."Q)T:DHTIFfH$Q8gr"N&IU5l?+fsW=M>h4)`rS\'5sd4K\@5%o5tP/0i`l;W%@)r&XMb)idLs(;.dW2j$KB]^)?A@h8P:*R;c-0ObtC3?sY3a/sAc#?n'U#?fir4]KLsC7hNf8947hr`_6OPBfR&_lqZ#OmQR0#t"<V9cPY>[2FiAX#FE4@W-IAV)[5Udk'?<`)!N'i8BR.nF!Ke'\+)u0g7s!2GCkS'eFH*&h-<rGO\>`5ZLe&;$79]<\/Me#b:mDC+n[*I4FItEdCa_>4m)VTg$'W$(t-tTGhKeZFEh[[p>D6Y8>(H,*Es67@%kc2A11A'I5L:\^EX9KQ4@e_Tg:(l#BZ*k[P$sL8[mXTM*/.8A:WqAO%N),W!Eo.fK2Nb-t?(B(Z:(>Zu9<WidsqCip:(A_k-j;1D$Jf;V^&WD(M/)?2r%:gp&)_g7=*3s4"ord3[PW"%)P"tlsOPl~>endstream
+/P 12 0 R
+>>
 endobj
 21 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2554
+/Author (Prateek Kumar Jena)
+/CreationDate (D\07220261205085832\05300\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261205085832\05300\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (Prateek Kumar Jena \055 Resume)
+/Trapped /False
+>>
+endobj
+22 0 obj
+<<
+/Length 10629
 >>
 stream
-Gau`T9ipAb'&E.0[!Ci^n&35+*QOjT+Unhg?UI0SL5fXmNkgrCZ5cE-rpd0aNYBkE__a.OS3p!B<E6VQl]ti9^oqPQ7N!?S'=)iC'":L\1ZJ8>:F9`8E3f)uNk:bELSQ$cm4]N5YQ>"K1SBmO=R3-!le3MMA?]4'%.%`<0(-,oUnl@2`8j`?>VN%277K$Er&YX^h!U2#c@k%%?^]p2V7?IlIZW#6-!dG7^smG*n?MkI9^^!_Iq[RYnGC_LIa@`>p,1(b2J.N$cGlm<#I8^BpA8H?fQ`luY2A"Z`(/Iu[0,IE6-3&"U9`-$"4(Y[kMQc0W9-th$=:b8iL6WsM1d3,K2M1^ebq%a%gA@m<VuaP@_IaYUCe:Ka]#3J7TS0Dc3Ks.I#.AA=g$h;`C/&V:F_]PVU/j',%fVs@Oe@7d2hodK5fErU?>.7adg.RNC,JQ49IjMUS_-rctUYDbmC'nRWH^t>q4DH$#f<2,V!?>1DJ).IZDA`QLY2X&<,Su$/pF06lC3+%\Xhc0K.L6VED#//XD*&=i^;2UPKWgTCS64-/hjC&MO@s.9Sb880*UoRcioBF0AuJ)`/2hPsk>;3B:NqI%OY")X.`Z`9$%E_]%!W[N=crp>D8TUeF]Behjrc?eBt,1,gI6cDeZOeTBa[$sbCnF0leu$pqT#JTOaW1c8sfb#EF4PApp/`3bo$>U`3H?rF)cHm*!3h\?kq%Nf`q+DJOM+:N)\@gPFURTbg$k`r#qEY1UWMe7\[RVIWY'f@MES:3R@PFQC4e14W2qHi1thhbo([1VY'PZprPKak3\eWSR<o+dI7b0IN,-T?Y'3.u8sZ`Fj`AcpE#/4ZB-@JY[_i+(DSUu/M2%m`PL=A0nfB#'>A<&A"S87oCH'rtbgA9fYk"oqI^AQAg7lQU_q<3CJ^E6T^>">CUXOa[HSSnE73`:X_tXl@f-KC`7Z\BsfOl"84^W"jnar^Wq=j%\r+W>me_&&4+Kgu8"Z.U^VG)AiCeS2d>Q3fXp#iRp3<5sm\u'l?G4#(qXB[d3S&YY/dknG>sGm-Xk@3nRnBY>,k3'g6&nB<8[*]H1Ed%+!#Fp#YGsBJOHi]I?js^BYT=IF3r<iuMPDB>b%]]DZ%9s$4!FZ?*ML&u#HjY<_A%P3TIJ-"$^RpTdqNF?M`N7'2DmYc_$<&1Bm\;Ll8>B/-;pR-1rNbUF!+mK-HhAVZGm9EV\1&r^27D=T1qj(Ch+r'6Wtj!$s4HFl6QZ'%4UlO4?#6Eh:P\t2j!@iBSU.nIM)R5L<7,(=og5Z0dG:mqFD:^e$u)dX(8DF/W+Q*8Vin,r`p%%8W5_2aJM'#l(r(*#0jN2Nb?7r-37f#1[mj"Y:c:]ROY_1Q^qbt5^U\`CghOGUd;$V\@GXOImR$IZ.:Mnlg`'IAJ_9V9-M"iab8KIjPi+Hm2Y3b7dr6O!.bMHH^u)Lani4\$r+nA60,0hk@g1aa`?@!VQAn@Sl\0\UpRjl#A[BU;V'bh#?$jV44B:+77/%@<Gt&.G<rL#Cc'.iXf$G(A]DrUMbCEt-Q>j5:!4o(<9Lh3?q,6&dPFL%X+h7p4+M$^W[0J5N<jBdKOGlb,VSm6oZ9,B@4?JA<gZ<g+.]X[=S]3[T<Hc-=unbaXM-V6l1inM/Y1PuFW]3DZKSY3qZg>jtcY5VTrP7K6OqZ+ZW?:&Hf2&_L!O_t>2UJ;s\6Fnc6P.QFl[gCjLcS0E,Q6<*PZ4ho-e/?KN-:%*d5aC'(:`e+8[:nS1]Yt;uX\OJki.\%2S[2f;#W<00RT-Z#[?G2R'QuMN>-3p8FW_``k7Idtp#W3f.b9T[6bF7<![l8IL!,\Io5*'/qnb^7p@CmT[&DLE;#/98HI5;I=om&R*6#Z*Q;!;A^nJ&(^pUn1^aJ?,m_)2%+NWF_)l3XNgpr92Xd7D7MajVbX%7AJAHhuK(!9-@`.Ek118iaZum*CeeWpC^rSWJ\mkrmY%iDJ[(R>rtS9V'F=)R#VNA<o;joN)/fOg;+>]7C.mf8$-.j@NLRV02k7h<ckOr]L6="8Eip&=,9A%^YR1ZT7jmNRRK)?OD<&^@[0H+,A-AALkLY1(6!:=@UduS5^n%ShR>_)S4R#3fPWtZ>uNfWX[Q@fsK5T6`jeH!Ns9U8*`of\'1PYU%D[a)M[0bAtnP\4,e_k#MjnN$Z#2cHm`T@bn!*?I\0_dTE-VM%@"Ti^cI+Rq1]Q3g;dMBfqgSt`O5bk@BV,ghlZM]^YFd&PEX1Jp-Y<#pie380,SM$''K(5DSc."NJ[m9I#Pp8(kFT.C!$FUEjgGqD<g-L9T$GB<?6)dF`:);j@"LuH_(m8<\M63-gQ!8D?/RSNj"37Ui1U^U$;fipZi=">p/+\h;<H4#D"mI^pc%3bA@s.2KSK4*\@:V6K^S8#5Tupl#/E*0a>A618eQKK9h5YQ?BeKbMEcsdGacZjQNCkGA@HL5nEGa1\c->g\L,OdCtH?[Nm)p1c/X<If`T1A-S!nCGGH[kXUMu*f[%8i1QR%jTLgmi.<LERei=7#Qp!2bd%"M5DU3C#L&$SMB1CG5JRaOf)~>endstream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 48 773.8898 cm
+q
+.105882 .164706 .290196 rg
+BT 1 0 0 1 0 4 Tm /F2 22 Tf 26 TL 120.6958 0 Td (PRATEEK KUMAR JENA) Tj T* -120.6958 0 Td ET
+Q
+Q
+q
+1 0 0 1 48 771.8898 cm
+Q
+q
+1 0 0 1 48 759.5898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 9 Tf 12.3 TL 46.4583 0 Td (Lead Frontend Engineer | React | TypeScript | Micro Frontends | Payments | AI-Assisted Development) Tj T* -46.4583 0 Td ET
+Q
+Q
+q
+1 0 0 1 48 747.2898 cm
+q
+BT 1 0 0 1 0 3.3 Tm 124.5378 0 Td 12.3 TL /F1 9 Tf 0 0 0 rg (Bengaluru, India | +91-8123888117 | ) Tj .133333 .333333 .643137 rg (prateikjena@outlook.com) Tj T* -124.5378 0 Td ET
+Q
+Q
+q
+1 0 0 1 48 734.9898 cm
+q
+BT 1 0 0 1 0 3.3 Tm 2.4002 0 Td 12.3 TL /F1 8.9 Tf 0 0 0 rg (LinkedIn: ) Tj .133333 .333333 .643137 rg (linkedin.com/in/prateek-jena-5205032b1) Tj 0 0 0 rg ( | Portfolio: ) Tj .133333 .333333 .643137 rg (prateekio.vercel.app) Tj 0 0 0 rg ( | Medium: ) Tj .133333 .333333 .643137 rg (medium.com/@prateekjena7733) Tj T* -2.4002 0 Td ET
+Q
+Q
+q
+1 0 0 1 48 722.6898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.3 Tm /F1 9 Tf 12.3 TL 204.8673 0 Td (Notice period: 60 days) Tj T* -204.8673 0 Td ET
+Q
+Q
+q
+1 0 0 1 48 701.6898 cm
+q
+.105882 .164706 .290196 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 699.8898 cm
+q
+.8 w
+1 J
+.105882 .164706 .290196 RG
+n 0 0 m 499.2756 0 l S
+Q
+Q
+q
+1 0 0 1 48 638.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 49.2 Tm /F1 8.8 Tf 11.6 TL (Lead Frontend Engineer with 8+ years of experience building React and TypeScript products in payments, banking, telecom,) Tj T* (and enterprise software. Leads frontend architecture for Paymentus integrations at NTT DATA, where a Module Federation) Tj T* (platform of 4 applications lets 4+ teams release independently and Lighthouse scores reach 90+. Earlier built retail-banking) Tj T* (payment flows \(FD, IMPS, NEFT\) at DBS and cut build times by 35% with a Webpack 5 upgrade. Also builds Node.js back ends) Tj T* (\(Express, MongoDB\), covers production support during releases, and uses AI coding tools for scaffolding, tests, and docs.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 617.8898 cm
+q
+.105882 .164706 .290196 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 616.0898 cm
+q
+.8 w
+1 J
+.105882 .164706 .290196 RG
+n 0 0 m 499.2756 0 l S
+Q
+Q
+q
+1 0 0 1 48 601.4898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (Frontend:) Tj /F1 8.8 Tf ( React, React Native, TypeScript, Next.js, JavaScript, SCSS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 589.8898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (Architecture:) Tj /F1 8.8 Tf ( Micro Frontends, Module Federation, Webpack, Design Systems, Shared Component Libraries, Storybook) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 578.2898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (State & Data:) Tj /F1 8.8 Tf ( Redux, Redux-Saga, Redux-Thunk, TanStack Query, Context API, RxJS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 566.6898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (AI & Prompting:) Tj /F1 8.8 Tf ( Prompt Engineering, AI-Assisted Development, Context Engineering, Claude, GitHub Copilot, Gemini) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 555.0898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (Testing:) Tj /F1 8.8 Tf ( Jest, React Testing Library, Cypress, Playwright) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 543.4898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (Monitoring & Support:) Tj /F1 8.8 Tf ( Dynatrace, Azure Dashboards, Production Support, Hypercare, Incident Triage) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 531.8898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (Backend & Cloud:) Tj /F1 8.8 Tf ( Node.js, Express, AWS \(Lambda, S3, CloudFront, CloudWatch, IAM\), MongoDB, Docker) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 520.2898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (Engineering:) Tj /F1 8.8 Tf ( Git, CI/CD, Linux, Performance Optimization, Accessibility, Code Review, Mentoring, Hiring) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 499.2898 cm
+q
+.105882 .164706 .290196 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (WORK EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 497.4898 cm
+q
+.8 w
+1 J
+.105882 .164706 .290196 RG
+n 0 0 m 499.2756 0 l S
+Q
+Q
+q
+1 0 0 1 48 481.9898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (Lead Engineer - Launch by NTT DATA | Feb 2024 - Present) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 446.3898 cm
+q
+BT 1 0 0 1 3 26.0 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 26.0 Tm /F1 8.8 Tf 11.6 TL (Lead frontend architecture for integrating the Paymentus billing platform into enterprise utility products across several client) Tj T* (accounts. Mentor a team of 4 frontend developers, take part in hiring, review code to keep standards consistent, and join) Tj T* (architecture decisions and design reviews.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 433.9898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Architected a Module Federation platform of 4 applications that 4+ teams build and deploy independently.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 421.5898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Modernized the Webpack build pipeline and dependency graph for faster builds and steadier CI.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 409.1898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Built a shared component library and design system, documented in Storybook and used across the teams.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 385.1898 cm
+q
+BT 1 0 0 1 3 14.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 14.4 Tm /F1 8.8 Tf 11.6 TL (Reached 90+ Lighthouse scores for performance, accessibility, and best practices; cut bundle size with code splitting and) Tj T* (compression.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 361.1898 cm
+q
+BT 1 0 0 1 3 14.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 14.4 Tm /F1 8.8 Tf 11.6 TL (Support live releases and hypercare: watch Dynatrace and Azure dashboards for errors and slowdowns, and work incidents) Tj T* (through with backend, QA, and support teams.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 337.1898 cm
+q
+BT 1 0 0 1 3 14.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 14.4 Tm /F1 8.8 Tf 11.6 TL (Use Claude, GitHub Copilot, and Gemini for component scaffolding, test generation, and documentation, and share the) Tj T* (prompt patterns that work with the team.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 324.5898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F3 8.8 Tf 11.6 TL (Tech: React, TypeScript, TanStack Query, Redux, Module Federation, Webpack, Storybook, Playwright, SCSS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 309.0898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (Frontend Engineer - Development Bank of Singapore \(DBS\) | May 2022 - Jan 2024) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 285.0898 cm
+q
+BT 1 0 0 1 3 14.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 14.4 Tm /F1 8.8 Tf 11.6 TL (Built and maintained three retail internet-banking payment flows \(FD, IMPS, NEFT\) used in production by bank customers,) Tj T* (shipped in monthly releases.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 272.6898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Led the Webpack 3 to Webpack 5 upgrade across all apps, cutting build times by 35% and reducing bundle size.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 248.6898 cm
+q
+BT 1 0 0 1 3 14.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 14.4 Tm /F1 8.8 Tf 11.6 TL (Led the JavaScript-to-TypeScript migration across several modules, taking runtime defects in those modules to zero and) Tj T* (making the code easier to maintain.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 236.2898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Worked with security, QA, and backend teams on production reliability and regulatory compliance for banking flows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 223.6898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F3 8.8 Tf 11.6 TL (Tech: React, Redux, Context API, TypeScript, SASS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 208.1898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (Frontend Engineer - Cognizant \(Client: Verizon\) | Jul 2020 - Mar 2022) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 195.7898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Built customer authentication and digital engagement flows for Verizon's customer-facing platforms.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 183.3898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Improved navigation performance and onboarding through routing optimization and reusable UI architecture.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 159.3898 cm
+q
+BT 1 0 0 1 3 14.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 14.4 Tm /F1 8.8 Tf 11.6 TL (Delivered API integrations, a reusable form-validation system, and accessibility improvements across customer-facing) Tj T* (applications.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 146.7898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F3 8.8 Tf 11.6 TL (Tech: React, Redux, Redux-Saga) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 131.2898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (Full Stack Developer - Sparity | Jul 2019 - May 2020) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 118.8898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Built scalable multi-module dashboards using React, Node.js, and Express.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 106.4898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Improved real-time data synchronization and state management using RxJS patterns.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 93.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F3 8.8 Tf 11.6 TL (Tech: React, RxJS, Node.js, Express) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 78.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F2 9.2 Tf 12 TL (Frontend Developer - PeopleLink Unified Communications | Sep 2017 - Nov 2018) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 65.9898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Developed conferencing UI components and deployment automation for enterprise communication products.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 53.5898 cm
+q
+BT 1 0 0 1 3 2.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Contributed to Linux deployment pipelines and cloud dashboard integrations across AWS and Azure.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 40.9898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.8 Tm /F3 8.8 Tf 11.6 TL (Tech: React, JavaScript, Linux, AWS, Azure) Tj T* ET
+Q
+Q
+
+endstream
+endobj
+23 0 obj
+<<
+/Length 4959
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 48 792.8898 cm
+q
+.105882 .164706 .290196 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (PERSONAL PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 791.0898 cm
+q
+.8 w
+1 J
+.105882 .164706 .290196 RG
+n 0 0 m 499.2756 0 l S
+Q
+Q
+q
+1 0 0 1 48 718.4898 cm
+q
+BT 1 0 0 1 3 60.8 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 60.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (FRAME \(Cross-Platform Personal Media App\)) Tj /F1 8.8 Tf ( - Built a media app for iOS, iPadOS, macOS, and Windows \(Android) Tj T* (planned\) that streams self-hosted SMB libraries over LAN or Tailscale and scans media from the local device filesystem.) Tj T* (Unified media identity across LAN and Tailscale endpoints to prevent duplicate content and playback state; server-scoped) Tj T* (movie, TV, anime, and custom libraries with persistent metadata and progress; background TMDB metadata and English) Tj T* (subtitle enrichment that never blocks library discovery; native playback via AVFoundation and Media Foundation with) Tj T* (FFmpeg-backed processing.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 706.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 2.8 Tm /F1 8.8 Tf 11.6 TL (Tech: React Native, TypeScript, SMB, FFmpeg, TMDB, Tailscale. Built with Claude, GitHub Copilot, and Gemini.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 683.6898 cm
+q
+BT 1 0 0 1 3 14.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 14.4 Tm 11.6 TL /F2 8.8 Tf (Medium Posts Service \(Personal Project\)) Tj /F1 8.8 Tf ( - Node.js service that fetches my posts from Medium and serves them, using) Tj T* (MongoDB as a cache so posts are not re-fetched from Medium on every request.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 672.0898 cm
+q
+BT 1 0 0 1 14 2.8 Tm 11.6 TL /F1 8.8 Tf 0 0 0 rg (Tech: Node.js, MongoDB | Posts: ) Tj .133333 .333333 .643137 rg (medium.com/@prateekjena7733) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 648.0898 cm
+q
+BT 1 0 0 1 3 14.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 14.4 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (Local API Mock \(Chrome Extension\)) Tj /F1 8.8 Tf ( - Published Chrome extension for intercepting and mocking API responses locally) Tj T* (during development, with request/response editing, persistence, and an enable/disable toggle.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 636.4898 cm
+q
+BT 1 0 0 1 14 2.8 Tm 11.6 TL /F1 8.8 Tf 0 0 0 rg (GitHub: ) Tj .133333 .333333 .643137 rg (github.com/warmachine7733/interceptor-extension) Tj 0 0 0 rg ( | ) Tj .133333 .333333 .643137 rg (Chrome Web Store: Local API Mock) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 612.4898 cm
+q
+BT 1 0 0 1 3 14.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 14.4 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (wp-react-cli \(Webpack React CLI Toolkit\)) Tj /F1 8.8 Tf ( - Published npm CLI for scaffolding React projects with a pre-optimized) Tj T* (Webpack configuration.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 600.8898 cm
+q
+BT 1 0 0 1 14 2.8 Tm 11.6 TL /F1 8.8 Tf 0 0 0 rg (GitHub: ) Tj .133333 .333333 .643137 rg (github.com/warmachine7733/wp-react-cli) Tj 0 0 0 rg ( | npm: ) Tj .133333 .333333 .643137 rg (npmjs.com/package/wp-react-cli) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 576.8898 cm
+q
+BT 1 0 0 1 3 14.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 14.4 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (Package Version Tracker) Tj /F1 8.8 Tf ( - React and Redux dashboard that tracks package versions across multiple projects, detects) Tj T* (updates automatically, and analyzes dependencies.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 565.2898 cm
+q
+BT 1 0 0 1 14 2.8 Tm 11.6 TL /F1 8.8 Tf 0 0 0 rg (GitHub: ) Tj .133333 .333333 .643137 rg (github.com/warmachine7733/pkg-json-trails) Tj 0 0 0 rg ( | Live: ) Tj .133333 .333333 .643137 rg (pkg-json-trails.vercel.app) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 544.2898 cm
+q
+.105882 .164706 .290196 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 542.4898 cm
+q
+.8 w
+1 J
+.105882 .164706 .290196 RG
+n 0 0 m 499.2756 0 l S
+Q
+Q
+q
+1 0 0 1 48 527.8898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (B.Tech - Government College of Engineering, Keonjhar, Odisha, India) Tj /F1 8.8 Tf ( | Mar 2012 - Mar 2016 | CGPA: 7.3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 514.7898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (12th \(Higher Secondary\)) Tj /F1 8.8 Tf ( | Mar 2010 - Mar 2012 | 80%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 501.6898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (10th \(Secondary\)) Tj /F1 8.8 Tf ( | Mar 2010 | 88%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 480.6898 cm
+q
+.105882 .164706 .290196 rg
+BT 1 0 0 1 0 2.5 Tm /F2 10.5 Tf 13 TL (CERTIFICATIONS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 478.8898 cm
+q
+.8 w
+1 J
+.105882 .164706 .290196 RG
+n 0 0 m 499.2756 0 l S
+Q
+Q
+q
+1 0 0 1 48 464.2898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F2 8.8 Tf 0 0 0 rg (Build incredibly scalable apps with a microfrontend architecture) Tj /F1 8.8 Tf ( | Udemy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 451.1898 cm
+q
+BT 1 0 0 1 0 2.8 Tm 11.6 TL /F1 8.8 Tf 0 0 0 rg (Certificate of Completion | Credential: ) Tj .133333 .333333 .643137 rg (UC-06aef201-4cb4-4986-a3e0-7246dee76e0d) Tj T* ET
+Q
+Q
+
+endstream
+endobj
+24 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 321.0648 748.7898 422.7378 759.5898 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (mailto\072prateikjena\100outlook\056com)
+>>
+/P 3 0 R
+>>
+endobj
+25 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 88.9906 736.4898 247.286 747.2898 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057linkedin\056com\057in\057prateek\055jena\0555205032b1)
+>>
+/P 3 0 R
+>>
+endobj
+26 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 292.142 736.4898 372.2776 747.2898 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057prateekio\056vercel\056app)
+>>
+/P 3 0 R
+>>
+endobj
+27 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 416.1368 736.4898 544.8753 747.2898 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057medium\056com\057\100prateekjena7733)
+>>
+/P 3 0 R
+>>
+endobj
+28 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 194.3872 673.1298 321.6792 683.6898 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057medium\056com\057\100prateekjena7733)
+>>
+/P 12 0 R
+>>
+endobj
+29 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 94.2784 637.5298 291.3808 648.0898 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057warmachine7733\057interceptor\055extension)
+>>
+/P 12 0 R
+>>
+endobj
+30 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 298.5616 637.5298 439.8984 648.0898 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057chromewebstore\056google\056com\057detail\057local\055api\055mock\057cnbebghfccibfmnnmekgmgffnkjjcfij)
+>>
+/P 12 0 R
+>>
+endobj
+31 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 94.2784 601.9298 254.192 612.4898 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057warmachine7733\057wp\055react\055cli)
+>>
+/P 12 0 R
+>>
+endobj
+32 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 283.3816 601.9298 409.0544 612.4898 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057npmjs\056com\057package\057wp\055react\055cli)
+>>
+/P 12 0 R
+>>
+endobj
+33 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 94.2784 566.3298 263.9776 576.8898 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057warmachine7733\057pkg\055json\055trails)
+>>
+/P 12 0 R
+>>
+endobj
+34 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 292.1904 566.3298 389.9936 576.8898 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057pkg\055json\055trails\056vercel\056app)
+>>
+/P 12 0 R
+>>
+endobj
+35 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 196.5176 452.2298 377.5072 462.7898 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056udemy\056com\057certificate\057UC\05506aef201\0554cb4\0554986\055a3e0\0557246dee76e0d\057)
+>>
+/P 12 0 R
+>>
 endobj
 xref
-0 22
+0 36
 0000000000 65535 f 
-0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000331 00000 n 
-0000000513 00000 n 
-0000000711 00000 n 
-0000000891 00000 n 
-0000001006 00000 n 
-0000001241 00000 n 
-0000001447 00000 n 
-0000001688 00000 n 
-0000001885 00000 n 
-0000002076 00000 n 
-0000002277 00000 n 
-0000002464 00000 n 
-0000002691 00000 n 
-0000002957 00000 n 
-0000003027 00000 n 
-0000003327 00000 n 
-0000003394 00000 n 
-0000006960 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000149 00000 n 
+0000000389 00000 n 
+0000010622 00000 n 
+0000010673 00000 n 
+0000010780 00000 n 
+0000010892 00000 n 
+0000011007 00000 n 
+0000011207 00000 n 
+0000011439 00000 n 
+0000011644 00000 n 
+0000011913 00000 n 
+0000016371 00000 n 
+0000016609 00000 n 
+0000016890 00000 n 
+0000017121 00000 n 
+0000017346 00000 n 
+0000017581 00000 n 
+0000017799 00000 n 
+0000018075 00000 n 
+0000018414 00000 n 
+0000029097 00000 n 
+0000034109 00000 n 
+0000034310 00000 n 
+0000034540 00000 n 
+0000034744 00000 n 
+0000034959 00000 n 
+0000035175 00000 n 
+0000035413 00000 n 
+0000035694 00000 n 
+0000035925 00000 n 
+0000036150 00000 n 
+0000036385 00000 n 
+0000036603 00000 n 
 trailer
 <<
-/ID 
-[<7e445cfad53a2c5474561dc1639190b5><7e445cfad53a2c5474561dc1639190b5>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 18 0 R
-/Root 17 0 R
-/Size 22
+/Size 36
+/Root 1 0 R
+/Info 21 0 R
+/ID [ <7e445cfad53a2c5474561dc1639190b5> <7e445cfad53a2c5474561dc1639190b5> ]
 >>
 startxref
-9606
+36879
 %%EOF
