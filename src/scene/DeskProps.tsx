@@ -1,4 +1,3 @@
-import { toggleSound, useSoundOn } from "./sound";
 import React, { useEffect, useState } from "react";
 import { goals } from "../data/portfolio.data";
 import { useSvgId } from "./hooks";
@@ -361,33 +360,6 @@ export const GoalsNote: React.FC<PropProps> = ({ className }) => (
 
 // ------------------------------------------------------------ sound toggle
 
-/**
- * Turns the cat's purr on or off. Muted by default; the first press creates
- * the audio context (a user gesture), and plays a short purr as feedback.
- */
-export const SoundToggle: React.FC<PropProps> = ({ className }) => {
-  // Muted by default; this is the visitor's explicit switch (remembered between visits).
-  const on = useSoundOn();
-  return (
-    <button
-      type="button"
-      className={`scene-sound${on ? " is-on" : ""}${className ? ` ${className}` : ""}`}
-      aria-pressed={on}
-      aria-label={on ? "Sound on: turn the cat's purr off" : "Sound off: turn the cat's purr on"}
-      onClick={toggleSound}
-    >
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor" fillOpacity="0.15" />
-        {on ? (
-          <>
-            <path d="M15.5 9a4 4 0 0 1 0 6" />
-            <path d="M18 6.5a7.5 7.5 0 0 1 0 11" />
-          </>
-        ) : (
-          <path d="M16 9.5l5 5M21 9.5l-5 5" />
-        )}
-      </svg>
-      <span>{on ? "Purr on" : "Sound off"}</span>
-    </button>
-  );
-};
+/** No sound switch: the purr is always on. Kept as a no-op so existing layouts need no changes. */
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+export const SoundToggle: React.FC<PropProps> = (_props) => null;

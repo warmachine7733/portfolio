@@ -2,8 +2,8 @@
  * Sound for the cabin: the cat's purr, a real recording ("Cat purring" by Peter Hull,
  * CC BY-SA 4.0, see public/assets/audio/README.md) played as a seamless loop.
  *
- * Rules: muted by default; the visitor turns it on with the Sound toggle (the choice is
- * remembered). Nothing plays before that click, so there is no autoplay with sound.
+ * Rules: always on, no toggle. Browsers allow audio only after a user gesture, so the purr
+ * starts on the visitor's first click/tap/key anywhere on the page.
  * While on, the cat purrs softly as it sleeps; the purr fades out while it is awake and
  * fades back in when it falls asleep again. Only the recording plays: if it fails to
  * load, the cat stays silent.
@@ -12,13 +12,8 @@ import { useSyncExternalStore } from "react";
 
 type Listener = () => void;
 const listeners = new Set<Listener>();
-const STORE_KEY = "cabin-sound";
-let enabled = false;
-try {
-  enabled = typeof window !== "undefined" && window.localStorage.getItem(STORE_KEY) === "on";
-} catch {
-  enabled = false;
-}
+/** Sound is always on: the purr starts with the visitor's first click/tap/key (browsers block audio before that). */
+let enabled = true;
 
 const emit = () => listeners.forEach((l) => l());
 
@@ -29,11 +24,6 @@ export function isSoundOn(): boolean {
 /** Turn sound on or off. Must be called from a user gesture (click/key) so the browser lets audio start. */
 export function setSoundOn(on: boolean): void {
   enabled = on;
-  try {
-    window.localStorage.setItem(STORE_KEY, on ? "on" : "off");
-  } catch {
-    /* private mode */
-  }
   emit();
   if (on) {
     const ctx = getContext();
@@ -53,7 +43,7 @@ export function useSoundOn(): boolean {
       return () => listeners.delete(l);
     },
     () => enabled,
-    () => false
+    () => true
   );
 }
 
