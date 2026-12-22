@@ -28,9 +28,9 @@ module.exports = {
         use: ["style-loader", "css-loader"],
       },
       {
-        // Inlined so the resume preview and the cat's purr never request a .pdf/.wav URL, which download
+        // Inlined so the resume preview and the cat's purr/wake clip never request a .pdf/.wav/.mp4 URL, which download
         // managers (e.g. Internet Download Manager) intercept and answer with an empty 204.
-        test: /\.(pdf|wav)$/,
+        test: /\.(pdf|wav|mp4)$/,
         type: "asset/inline",
       },
     ],

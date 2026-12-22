@@ -41,3 +41,9 @@ declare module '*.wav' {
   const content: string;
   export default content;
 }
+
+// Video inlined the same way (the cat's wake clip)
+declare module '*.mp4' {
+  const content: string;
+  export default content;
+}

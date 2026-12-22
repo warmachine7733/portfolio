@@ -1,5 +1,4 @@
 import React from "react";
-import { SoundToggle } from "./DeskProps";
 import { StageView } from "./Stage";
 import { useActive, useWidth } from "./hooks";
 
@@ -18,7 +17,7 @@ const COMPACT = 620;
 
 /** Phone crops (stage px): porthole banner; desk with lantern + cat; desk with the mug. */
 const BANNER = { x: 600, y: 0, w: 840, h: 345 };
-const DESK_CAT = { x: 10, y: 330, w: 640, h: 210 };
+const DESK_CAT = { x: 10, y: 330, w: 612, h: 210 }; // stops before the book stack
 const DESK_MUG = { x: 1120, y: 330, w: 220, h: 210 };
 
 /**
@@ -55,7 +54,6 @@ export const CabinScene: React.FC<CabinSceneProps> = ({ className, variant = "ho
           <div className="scene-cabin-desk">
             <StageView crop={DESK_CAT} withCat decorative style={{ flex: `${DESK_CAT.w} 1 0` }} />
             <StageView crop={DESK_MUG} decorative style={{ flex: `${DESK_MUG.w} 1 0` }} />
-            <SoundToggle className="scene-cabin-sound" />
           </div>
         </>
       ) : layout === "medium" ? (
@@ -63,14 +61,12 @@ export const CabinScene: React.FC<CabinSceneProps> = ({ className, variant = "ho
           {children && <div className="scene-cabin-text">{children}</div>}
           <div className="scene-cabin-wrap">
             <StageView withCat eager />
-            <SoundToggle className="scene-cabin-sound" />
           </div>
         </>
       ) : (
         <div className="scene-cabin-wrap">
           <StageView withCat eager />
           {children && <div className="scene-cabin-text">{children}</div>}
-          <SoundToggle className="scene-cabin-sound" />
         </div>
       )}
     </div>

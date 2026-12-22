@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from "react";
-import { goals } from "../data/portfolio.data";
 import { useSvgId } from "./hooks";
 
 /** Every desk prop takes an optional class and scales to its container's width. */
@@ -8,93 +7,6 @@ export interface PropProps {
 }
 
 const cx = (...c: (string | false | undefined)[]) => c.filter(Boolean).join(" ");
-
-// ------------------------------------------------------------------- lamp
-
-/**
- * Articulated brass desk lamp, shade pointing down-left, warm bulb halo.
- * Put it on the right of a desk; the light cone is drawn by the scene.
- */
-export const Lamp: React.FC<PropProps> = ({ className }) => {
-  const id = useSvgId("lamp");
-  return (
-    <svg className={cx("scene-prop scene-lamp", className)} viewBox="0 0 200 260" aria-hidden="true" focusable="false">
-      <defs>
-        <linearGradient id={`${id}-brass`} x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#d2a468" />
-          <stop offset="0.5" stopColor="#7a5530" />
-          <stop offset="1" stopColor="#3b2714" />
-        </linearGradient>
-        <linearGradient id={`${id}-shade`} x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#3a3632" />
-          <stop offset="0.6" stopColor="#1c1a18" />
-          <stop offset="1" stopColor="#0c0b0a" />
-        </linearGradient>
-        <radialGradient id={`${id}-bulb`} cx="0.5" cy="0.5" r="0.5">
-          <stop offset="0" stopColor="#fff3d6" />
-          <stop offset="0.35" stopColor="#ffb86b" stopOpacity="0.9" />
-          <stop offset="1" stopColor="#ff8a2b" stopOpacity="0" />
-        </radialGradient>
-      </defs>
-      {/* base */}
-      <ellipse cx="150" cy="248" rx="40" ry="9" fill="#000" opacity="0.5" />
-      <path d="M112 246 Q150 226 188 246 L188 250 Q150 256 112 250 Z" fill={`url(#${id}-brass)`} />
-      <ellipse cx="150" cy="240" rx="9" ry="4" fill="#2a1d10" />
-      {/* lower arm */}
-      <path d="M150 240 L128 120" stroke={`url(#${id}-brass)`} strokeWidth="7" strokeLinecap="round" />
-      <path d="M156 238 L136 124" stroke="#2a1d10" strokeWidth="1.5" />
-      <circle cx="128" cy="120" r="8" fill="#5c4024" stroke="#d2a468" strokeWidth="1.5" />
-      {/* upper arm */}
-      <path d="M128 120 L80 62" stroke={`url(#${id}-brass)`} strokeWidth="6" strokeLinecap="round" />
-      <circle cx="80" cy="62" r="6.5" fill="#5c4024" stroke="#d2a468" strokeWidth="1.5" />
-      {/* spring */}
-      <path d="M134 150 l-6 -8 l8 -3 l-6 -8 l8 -3 l-6 -8" stroke="#9c7748" strokeWidth="1.3" fill="none" />
-      {/* shade */}
-      <g transform="rotate(28 64 70)">
-        <path d="M58 52 L84 52 L104 104 L22 104 Z" fill={`url(#${id}-shade)`} />
-        <path d="M58 52 L84 52" stroke="#d2a468" strokeWidth="2" />
-        <ellipse cx="63" cy="104" rx="41" ry="7" fill="#ffcf8f" />
-        <ellipse cx="63" cy="104" rx="41" ry="7" fill="none" stroke="#7a5530" strokeWidth="2" />
-        <circle className="scene-lamp-bulb" cx="63" cy="112" r="26" fill={`url(#${id}-bulb)`} />
-      </g>
-    </svg>
-  );
-};
-
-// -------------------------------------------------------------------- mug
-
-/** Dark ceramic mug with a "P/" mark and slowly curling steam. */
-export const CoffeeMug: React.FC<PropProps> = ({ className }) => {
-  const id = useSvgId("mug");
-  return (
-    <svg className={cx("scene-prop scene-mug", className)} viewBox="0 0 120 160" aria-hidden="true" focusable="false">
-      <defs>
-        <linearGradient id={`${id}-body`} x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0" stopColor="#151515" />
-          <stop offset="0.25" stopColor="#3a3632" />
-          <stop offset="0.55" stopColor="#232120" />
-          <stop offset="1" stopColor="#5a3b22" />
-        </linearGradient>
-      </defs>
-      <g className="scene-steam" fill="none" stroke="#f1e8da" strokeLinecap="round" strokeWidth="3.4">
-        <path className="scene-steam-1" opacity="0.3" d="M42 62 C34 50 50 42 42 30 C36 22 44 14 40 6" />
-        <path className="scene-steam-2" opacity="0.3" d="M58 62 C66 50 50 40 60 28 C66 20 56 12 60 2" />
-        <path className="scene-steam-3" opacity="0.3" d="M72 62 C66 52 78 46 72 34" />
-      </g>
-      <ellipse cx="56" cy="154" rx="44" ry="5" fill="#000" opacity="0.55" />
-      <path d="M90 86 C114 84 114 126 88 128" fill="none" stroke="#2b2826" strokeWidth="9" strokeLinecap="round" />
-      <path d="M90 86 C110 86 110 124 88 126" fill="none" stroke="#5a3b22" strokeWidth="2" opacity="0.7" />
-      <path d="M14 70 L98 70 L94 146 Q93 154 84 154 L28 154 Q19 154 18 146 Z" fill={`url(#${id}-body)`} />
-      <ellipse cx="56" cy="70" rx="42" ry="7" fill="#2a2522" />
-      <ellipse cx="56" cy="71" rx="37" ry="5" fill="#3b2213" />
-      <ellipse cx="50" cy="70" rx="18" ry="2" fill="#6b3f1f" opacity="0.6" />
-      <text x="54" y="122" textAnchor="middle" fontFamily="'JetBrains Mono', monospace" fontWeight="600" fontSize="30" fill="#e9dcc6">
-        P/
-      </text>
-      <path d="M90 76 L87 146" stroke="#ff9a45" strokeWidth="2.5" opacity="0.35" />
-    </svg>
-  );
-};
 
 // ------------------------------------------------------------------ clock
 
@@ -206,25 +118,6 @@ export const Books: React.FC<PropProps> = ({ className }) => {
   );
 };
 
-// ------------------------------------------------------------- headphones
-
-/** Over-ear headphones resting upright. */
-export const Headphones: React.FC<PropProps> = ({ className }) => (
-  <svg className={cx("scene-prop scene-headphones", className)} viewBox="0 0 200 160" aria-hidden="true" focusable="false">
-    <path d="M36 110 C30 30 170 30 164 110" fill="none" stroke="#141414" strokeWidth="13" strokeLinecap="round" />
-    <path d="M36 110 C30 30 170 30 164 110" fill="none" stroke="#3a3632" strokeWidth="3" strokeLinecap="round" transform="translate(0 -4)" opacity="0.8" />
-    <path d="M52 56 C80 30 120 30 148 56" fill="none" stroke="#6b4a2a" strokeWidth="7" strokeLinecap="round" opacity="0.9" />
-    <rect x="30" y="86" width="10" height="20" rx="3" fill="#b98a4e" />
-    <rect x="160" y="86" width="10" height="20" rx="3" fill="#b98a4e" />
-    <rect x="14" y="100" width="34" height="54" rx="14" fill="#121212" />
-    <rect x="18" y="104" width="26" height="46" rx="11" fill="#2a2725" />
-    <rect x="152" y="100" width="34" height="54" rx="14" fill="#121212" />
-    <rect x="156" y="104" width="26" height="46" rx="11" fill="#2a2725" />
-    <path d="M24 108 v36" stroke="#fff" strokeOpacity="0.12" strokeWidth="2" strokeLinecap="round" />
-    <path d="M178 108 v36" stroke="#ff8a2b" strokeOpacity="0.35" strokeWidth="2" strokeLinecap="round" />
-  </svg>
-);
-
 // ---------------------------------------------------------------- lantern
 
 /** Ship's oil lantern with a gently flickering flame. */
@@ -324,42 +217,3 @@ export const Radio: React.FC<PropProps> = ({ className }) => {
     </svg>
   );
 };
-
-// ------------------------------------------------------------- goals note
-
-/**
- * Handwritten sticky note pinned to the wall: "Goals →" and the list from
- * `goals` in portfolio.data.ts, with ticks for done items. Real text (not an
- * image), so screen readers get the list.
- */
-export const GoalsNote: React.FC<PropProps> = ({ className }) => (
-  <aside className={cx("scene-note", className)} aria-label="Goals">
-    <div className="scene-note-paper">
-      <span className="scene-note-pin" aria-hidden="true" />
-      <p className="scene-note-title">
-        Goals <span aria-hidden="true">→</span>
-      </p>
-      <ul>
-        {goals.map((g) => (
-          <li key={g.text} className={g.done ? "is-done" : undefined}>
-            <span className="scene-note-box" aria-hidden="true">
-              {g.done && (
-                <svg viewBox="0 0 12 12">
-                  <path d="M2 6.5 L5 9.5 L10.5 2" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-                </svg>
-              )}
-            </span>
-            <span>{g.text}</span>
-            {g.done && <span className="sr-only"> (done)</span>}
-          </li>
-        ))}
-      </ul>
-    </div>
-  </aside>
-);
-
-// ------------------------------------------------------------ sound toggle
-
-/** No sound switch: the purr is always on. Kept as a no-op so existing layouts need no changes. */
-// eslint-disable-next-line @typescript-eslint/no-unused-vars
-export const SoundToggle: React.FC<PropProps> = (_props) => null;

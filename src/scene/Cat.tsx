@@ -12,6 +12,27 @@ type Eye = "closed" | "half" | "open";
 type Act = "touch" | "twitch" | "flick" | null;
 
 const rand = (a: number, b: number) => a + Math.random() * (b - a);
+
+/**
+ * The wake clip: real footage of this exact cat (generated from the site's own frame), so it
+ * starts and ends on the photo. Inlined in a lazy chunk and turned into a blob URL, so download
+ * managers never see an .mp4 request. Loaded on first hover/focus/click.
+ */
+let clipLoad: Promise<string> | null = null;
+let clipUrl: string | null = null;
+const loadClip = () =>
+  (clipLoad ??= import(/* webpackChunkName: "cat-wake" */ "../../public/assets/scene/cat/wake.mp4")
+    .then((m) => fetch(m.default))
+    .then((r) => r.blob())
+    .then((b) => (clipUrl = URL.createObjectURL(b)))
+    .catch((e) => {
+      clipLoad = null;
+      throw e;
+    }));
+const preload = () => {
+  preloadMeow();
+  void loadClip().catch(() => undefined);
+};
 const CAT = "/assets/scene/cat/";
 
 /**
@@ -64,6 +85,8 @@ export const Cat: React.FC<CatProps> = ({ className }) => {
   const [petting, setPetting] = useState(false);
   const [look, setLook] = useState(0);
   const [pose, setPose] = useState(0);
+  const [clip, setClip] = useState(false);
+  const videoRef = useRef<HTMLVideoElement>(null);
 
   const stateRef = useRef<CatState>("sleeping");
   stateRef.current = state;
@@ -132,21 +155,9 @@ export const Cat: React.FC<CatProps> = ({ className }) => {
     }, 170);
   }, [later]);
 
-  const wake = useCallback(
-    (e?: React.MouseEvent) => {
-      if (e && e.clientX) {
-        const r = e.currentTarget.getBoundingClientRect();
-        setLook(Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width - 0.72) * 3)));
-      } else setLook(0);
-      if (stateRef.current !== "sleeping") {
-        blink(); // awake already: a small reaction, never a restart
-        return;
-      }
-      if (performance.now() - lastPetAt.current < 500) return;
-
-      setState("waking");
-      setAct("touch");
-      purr.fadeAmbient(0, 1.6);
+  /** Fallback (reduced motion, or the clip failed to load): eyes open, a look around, back to sleep. */
+  const scripted = useCallback(
+    () => {
       const at = (ms: number, fn: () => void) => later(fn, ms);
       const k = reduced ? 0.6 : 1;
       at(380, () => setAct(null));
@@ -158,7 +169,7 @@ export const Cat: React.FC<CatProps> = ({ className }) => {
       at(2500 * k, blink);
       at(3100 * k, () => {
         setState("looking");
-        if (isSoundOn()) playMeow(0.35);
+        if (isSoundOn() && !reduced) playMeow(0.35);
       });
       at(3300 * k, () => setHead("port")); // up toward the porthole
       at(4700 * k, () => setHead("up")); // back toward the visitor
@@ -180,6 +191,68 @@ export const Cat: React.FC<CatProps> = ({ className }) => {
     },
     [later, reduced, blink]
   );
+
+  const wake = useCallback(
+    (e?: React.MouseEvent) => {
+      if (e && e.clientX) {
+        const r = e.currentTarget.getBoundingClientRect();
+        setLook(Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width - 0.72) * 3)));
+      } else setLook(0);
+      if (stateRef.current !== "sleeping") {
+        blink(); // awake already: a small reaction, never a restart
+        return;
+      }
+      if (performance.now() - lastPetAt.current < 500) return;
+
+      setState("waking");
+      setAct("touch");
+      purr.fadeAmbient(0, reduced ? 1.6 : 0.6);
+
+      if (!reduced) {
+        const v = videoRef.current;
+        if (v) {
+          const start = async (url: string) => {
+            if (v.src !== url) v.src = url;
+            v.currentTime = 0;
+            v.muted = !isSoundOn();
+            try {
+              await v.play();
+            } catch {
+              v.muted = true; // the browser refused sound: play silently rather than not at all
+              await v.play();
+            }
+          };
+          // already loaded (it preloads on hover/focus): start inside the click itself, so the
+          // browser counts it as user-initiated and allows the meow
+          (clipUrl ? start(clipUrl) : loadClip().then(start))
+            .catch((err) => {
+              console.warn("cat: wake clip could not play, using the fallback", err);
+              scripted();
+            });
+          return;
+        }
+      }
+      scripted();
+    },
+    [reduced, blink, scripted]
+  );
+
+  // clip playback drives the state (labels, purr fades)
+  const onClipTime = () => {
+    const v = videoRef.current;
+    if (!v) return;
+    const t = v.currentTime;
+    const next: CatState = t < 1.3 ? "waking" : t < 3.3 ? "looking" : "settling";
+    if (next !== stateRef.current) setState(next);
+  };
+  // The clip ends with the cat asleep in a slightly different pose from the photo: dissolve back
+  // to the original sleeping cat (CSS fades the clip out and the photo in).
+  const onClipEnd = () => {
+    setClip(false);
+    setAct(null);
+    setState("sleeping");
+    purr.fadeAmbient(1, 2.5);
+  };
 
   // petting the sleeping cat
   const endPet = useCallback(() => {
@@ -227,6 +300,7 @@ export const Cat: React.FC<CatProps> = ({ className }) => {
       data-pet={petting ? "" : undefined}
       data-head={head === "rest" ? undefined : head}
       data-pose={pose}
+      data-clip={clip ? "" : undefined}
       data-eyel={eyeL}
       data-eyer={eyeR}
       style={{ "--look": look } as React.CSSProperties}
@@ -237,14 +311,30 @@ export const Cat: React.FC<CatProps> = ({ className }) => {
         aria-label={LABEL[state]}
         title={state === "sleeping" ? "Click to wake the cat" : undefined}
         onClick={wake}
-        onPointerEnter={preloadMeow}
-        onFocus={preloadMeow}
+        onPointerEnter={preload}
+        onFocus={preload}
         onPointerMove={onPointerMove}
         onPointerLeave={onPointerLeave}
         onPointerCancel={onPointerLeave}
       >
         <CatLayers />
       </button>
+      <video
+        ref={videoRef}
+        className="scene-cat-video"
+        style={{ WebkitMaskImage: `url(${CAT}wake-mask.png)`, maskImage: `url(${CAT}wake-mask.png)` }}
+        playsInline
+        preload="none"
+        aria-hidden="true"
+        tabIndex={-1}
+        onPlaying={() => {
+          setClip(true);
+          setAct(null);
+        }}
+        onTimeUpdate={onClipTime}
+        onEnded={onClipEnd}
+        onError={() => setClip(false)}
+      />
       <span className="sr-only" role="status" aria-live="polite">
         {state === "sleeping" ? "" : LABEL[state]}
       </span>

@@ -1,0 +1,17 @@
+Upload cat-start-frame.png as BOTH the start frame and the end frame. Duration 10-15 s, 16:9, 1280x720 or higher.
+
+Animate only the cat in this reference image. Preserve its exact identity, tabby markings, white fur patches, face, body proportions and appearance.
+
+The camera is completely locked. The wooden desk, lantern, background and lighting must remain absolutely unchanged.
+
+The cat begins asleep in precisely its original curled position. It slowly twitches its ears, opens its eyes, lifts its head and looks around curiously. It then wakes fully, extends both front paws forward, stretches its shoulders and spine, raises its hindquarters and tail, and performs a natural full-body feline stretch.
+
+The cat opens its mouth and produces one natural, realistic meow. Its jaw movement must synchronise with the meow.
+
+It then slowly relaxes, lowers its body, curls back into its exact original sleeping position and closes its eyes.
+
+Photorealistic movement, natural feline anatomy, realistic fur physics, subtle breathing, consistent warm amber lighting.
+
+No camera movement, no scene changes, no new objects, no altered markings, no morphing, no duplicated limbs, no changes to the desk or lantern.
+
+The final frame must closely match the original reference image.

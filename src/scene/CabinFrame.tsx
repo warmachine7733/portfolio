@@ -1,6 +1,5 @@
 import React from "react";
 import { Cat } from "./Cat";
-import { SoundToggle } from "./DeskProps";
 import { StageView } from "./Stage";
 import { useActive } from "./hooks";
 
@@ -35,7 +34,6 @@ export const CabinFrame: React.FC<CabinFrameProps> = ({ top = "porthole", bottom
       {bottom === "desk" && (
         <div className="scene-frame-bottom">
           <StageView crop={DESK} withCat decorative />
-          <SoundToggle className="scene-frame-sound" />
         </div>
       )}
       {bottom === "map-desk" && (
@@ -46,7 +44,6 @@ export const CabinFrame: React.FC<CabinFrameProps> = ({ top = "porthole", bottom
               <Cat />
             </div>
           </div>
-          <SoundToggle className="scene-frame-sound" />
         </div>
       )}
     </div>

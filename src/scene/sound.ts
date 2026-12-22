@@ -8,76 +8,22 @@
  * fades back in when it falls asleep again. Only the recording plays: if it fails to
  * load, the cat stays silent.
  */
-import { useSyncExternalStore } from "react";
-
-type Listener = () => void;
-const listeners = new Set<Listener>();
-/** Sound is always on: the purr starts with the visitor's first click/tap/key (browsers block audio before that). */
-let enabled = true;
-
-const emit = () => listeners.forEach((l) => l());
-
+/** Sound is always on; browsers still block audio until the visitor's first gesture. */
 export function isSoundOn(): boolean {
-  return enabled;
-}
-
-/** Turn sound on or off. Must be called from a user gesture (click/key) so the browser lets audio start. */
-export function setSoundOn(on: boolean): void {
-  enabled = on;
-  emit();
-  if (on) {
-    const ctx = getContext();
-    if (ctx) void ctx.resume();
-    unlocked = true;
-    purr.startContinuous();
-  } else {
-    purr.stop(true);
-  }
-}
-
-/** React hook: current sound state, shared by every SoundToggle and Cat. */
-export function useSoundOn(): boolean {
-  return useSyncExternalStore(
-    (l) => {
-      listeners.add(l);
-      return () => listeners.delete(l);
-    },
-    () => enabled,
-    () => true
-  );
+  return true;
 }
 
 /** True once a click/tap/key has let the browser play audio. */
 let unlocked = false;
 
-/** React hook: has audio been unlocked by a user gesture yet? */
-export function useAudioUnlocked(): boolean {
-  return useSyncExternalStore(
-    (l) => {
-      listeners.add(l);
-      return () => listeners.delete(l);
-    },
-    () => unlocked,
-    () => false
-  );
-}
-
-export function toggleSound(): void {
-  setSoundOn(!enabled);
-}
-
-/**
- * A visitor who turned sound on during an earlier visit: the browser still needs a
- * gesture on this visit, so the purr resumes on their first click/tap/key (never before).
- */
+/** The browser needs a gesture before any audio: start the purr on the first click/tap/key. */
 function resumeOnFirstGesture(): void {
   if (typeof window === "undefined") return;
   ["pointerdown", "touchstart", "click", "keydown"].forEach((type) =>
     window.removeEventListener(type, resumeOnFirstGesture, true)
   );
-  if (unlocked || !enabled) return;
+  if (unlocked) return;
   unlocked = true;
-  emit();
   const ctx = getContext();
   if (!ctx) return;
   void ctx.resume();
@@ -120,8 +66,6 @@ interface Voice {
 }
 
 // ------------------------------------------------ the real recording
-/** Genuine purr recording (Wikimedia Commons, CC BY-SA 4.0, see public/assets/audio/README.md). */
-export const PURR_URL = "/assets/audio/purr.wav";
 let recording: AudioBuffer | null = null;
 let recordingState: "idle" | "loading" | "ready" | "failed" = "idle";
 const whenLoaded: Array<() => void> = [];
@@ -170,13 +114,12 @@ class PurrEngine {
 
   /** Start (or keep) purring. `level` is the peak volume, kept low. */
   start(level = 0.16): void {
-    if (!enabled) return;
     const ctx = getContext();
     if (!ctx) return;
     if (ctx.state === "suspended") void ctx.resume();
     // Prefer the real recording: if it hasn't loaded yet, start once it has (silent if it fails)
     if (!recording && (recordingState === "idle" || recordingState === "loading")) {
-      loadRecording(ctx, () => enabled && this.start(level));
+      loadRecording(ctx, () => this.start(level));
       return;
     }
     window.clearTimeout(this.stopTimer);
@@ -211,7 +154,7 @@ class PurrEngine {
 
   /** Dip the ambient purr (cat waking: 0) or bring it back (cat asleep again: 1) over `seconds`. */
   fadeAmbient(mul: number, seconds: number): void {
-    if (!this.continuous || !enabled) return;
+    if (!this.continuous) return;
     const v = this.voice;
     if (!v) {
       if (mul > 0) this.start(this.ambient * mul);
@@ -229,7 +172,7 @@ class PurrEngine {
     const v = this.voice;
     if (!v) return;
     // Continuous mode: settle back to the ambient purr instead of going silent
-    if (this.continuous && enabled && !immediate) {
+    if (this.continuous && !immediate) {
       const now = v.master.context.currentTime;
       const target = recording ? Math.min(1, this.ambient * 3.2) : this.ambient;
       v.master.gain.cancelScheduledValues(now);
@@ -260,16 +203,6 @@ class PurrEngine {
     }, (fade + 0.2) * 1000);
   }
 
-  /** A short purr (e.g. when the cat wakes or sound is switched on). */
-  burst(seconds = 1.6, level = 0.1): void {
-    if (!enabled) return;
-    const wasPlaying = this.playing;
-    this.start(level);
-    if (!wasPlaying || this.continuous) {
-      window.clearTimeout(this.stopTimer);
-      this.stopTimer = window.setTimeout(() => this.stop(), seconds * 1000);
-    }
-  }
 }
 
 /** The single purr voice shared by all cats on the page. */
@@ -297,7 +230,6 @@ export function preloadMeow(): void {
 
 /** Play one meow. Silent if the recording can't load. The purr dips underneath it. */
 export function playMeow(volume = 0.9): void {
-  if (!enabled) return;
   const ctx = getContext();
   if (!ctx) return;
   if (ctx.state === "suspended") void ctx.resume();

@@ -1,3 +1,4 @@
+import { Steam, STEAM_BOX } from "./Steam";
 import React, { useEffect, useState } from "react";
 import { goals } from "../data/portfolio.data";
 import { Cat } from "./Cat";
@@ -112,11 +113,7 @@ export const Stage: React.FC<StageProps> = ({ withCat, decorative, eager }) => {
       <span className="scene-l scene-st-glare" style={place({ x: 722, y: 0, w: 840, h: 316 })} aria-hidden="true" />
       <span className="scene-l scene-st-lantern" style={place({ x: 0, y: 290, w: 200, h: 220 })} aria-hidden="true" />
       <span className="scene-l scene-st-lamp" style={place({ x: 1100, y: 330, w: 480, h: 210 })} aria-hidden="true" />
-      <span className="scene-l scene-st-steam" style={place({ x: 1178, y: 318, w: 70, h: 104 })} aria-hidden="true">
-        <i />
-        <i />
-        <i />
-      </span>
+      <Steam className="scene-l scene-st-steam" style={place(STEAM_BOX)} />
       <NoteText decorative={decorative} />
       <ClockDigits decorative={decorative} />
       {withCat && (
