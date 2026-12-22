@@ -210,11 +210,9 @@
   position: absolute; left: -32.71%; top: -81.54%; width: 140.04%; height: 198.35%;
   object-fit: fill; pointer-events: none; opacity: 0; visibility: hidden;
   -webkit-mask-size: 100% 100%; mask-size: 100% 100%; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
-  transition: opacity 1.1s ease-in-out, visibility 0s linear 1.1s;
 }
-.scene-cat-art { transition: opacity 1.1s ease-in-out; }
-.scene-cat[data-clip] .scene-cat-video { opacity: 1; visibility: visible; transition: none; }
-.scene-cat[data-clip] .scene-cat-art { opacity: 0; transition: none; }
+.scene-cat[data-clip] .scene-cat-video { opacity: 1; visibility: visible; }
+.scene-cat[data-clip] .scene-cat-art { opacity: 0; }
 .scene-cat-l { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 .scene-cat-shadow { position: absolute; left: 4%; right: 8%; bottom: 2%; height: 9%; border-radius: 50%; background: radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0.6), transparent 70%); transition: opacity 0.6s var(--ease), transform 0.6s var(--ease); }
 .scene-cat-breath { position: absolute; inset: 0; transform-origin: 62% 96%; animation: scene-breathe2 4.4s ease-in-out infinite; transition: filter 0.3s; }

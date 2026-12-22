@@ -242,11 +242,10 @@ export const Cat: React.FC<CatProps> = ({ className }) => {
     const v = videoRef.current;
     if (!v) return;
     const t = v.currentTime;
-    const next: CatState = t < 1.3 ? "waking" : t < 3.3 ? "looking" : "settling";
+    const next: CatState = t < 1.3 ? "waking" : t < 3.2 ? "looking" : "settling";
     if (next !== stateRef.current) setState(next);
   };
-  // The clip ends with the cat asleep in a slightly different pose from the photo: dissolve back
-  // to the original sleeping cat (CSS fades the clip out and the photo in).
+  // The clip ends on the same frame as the photo, so the photo simply takes over again.
   const onClipEnd = () => {
     setClip(false);
     setAct(null);
